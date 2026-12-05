@@ -73,7 +73,7 @@
     document.getElementById('sugclose').addEventListener('click', function () { dlg.close(); });
     document.getElementById('sugsave').addEventListener('click', function () {
       var ticks = rowsEl.querySelectorAll('input[type=checkbox]:checked');
-      if (!ticks.length) { G.toast('Tick the ones that look right first.', true); return; }
+      if (!ticks.length) { G.toast('Check the box next to the right addresses first.', true); return; }
       var jobs = Array.prototype.map.call(ticks, function (t) {
         var x = found[+t.getAttribute('data-i')];
         return G.api('/api/venues/' + encodeURIComponent(x.id), { address: x.candidate.address, lat: x.candidate.lat, lng: x.candidate.lng });

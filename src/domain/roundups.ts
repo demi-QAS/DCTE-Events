@@ -108,26 +108,26 @@ export function checks(r: Roundup, picked: Picked[]): Check[] {
   const out: Check[] = [];
   for (const { item: it } of picked) {
     const name = `"${it.title}"`;
-    if (it.kind === 'recurring' && !it.always_include && !it.trans_centered) out.push({ level: 'warn', key: it.key, text: `${name} is a recurring event. The doc says to skip those unless they're trans-centered.` });
-    if (/book club/i.test(it.title)) out.push({ level: 'warn', key: it.key, text: `${name} looks like a book club. The doc says skip them: the turnaround is too short.` });
-    if (/orientation required|members only|membership required|must have attended/i.test(`${it.details} ${it.notes} ${it.cost_line}`)) out.push({ level: 'warn', key: it.key, text: `${name} may need membership or a prerequisite. The doc says don't include those.` });
+    if (it.kind === 'recurring' && !it.always_include && !it.trans_centered) out.push({ level: 'warn', key: it.key, text: `${name} is a regular event without a ★. DCTE's guidelines say to leave regular events out unless they're trans-centered.` });
+    if (/book club/i.test(it.title)) out.push({ level: 'warn', key: it.key, text: `${name} looks like a book club. DCTE's guidelines say to leave those out: there isn't enough time between the post and the meeting.` });
+    if (/orientation required|members only|membership required|must have attended/i.test(`${it.details} ${it.notes} ${it.cost_line}`)) out.push({ level: 'warn', key: it.key, text: `${name} may require a membership or an earlier session. DCTE's guidelines say to leave those out.` });
     if (!it.start && !it.time_note) out.push({ level: 'stop', key: it.key, text: `${name} has no start time.` });
     if (!it.venue && !it.location_text) out.push({ level: 'stop', key: it.key, text: `${name} has no location.` });
-    if (!it.organizers) out.push({ level: 'warn', key: it.key, text: `${name} has no organizer. Every slide says "Hosted by".` });
+    if (!it.organizers) out.push({ level: 'warn', key: it.key, text: `${name} has no organizer. Every event on a slide says who's hosting.` });
     if (it.venue?.never_accessible && it.wheelchair === 'Yes') out.push({ level: 'stop', key: it.key, text: `${name} is marked ♿ but ${it.venue.name} is locked to "never mark accessible".` });
     if (!isVirtual(it) && !it.wheelchair && it.venue && !it.venue.never_accessible) {
       if (it.venue.wheelchair === 'Partial') out.push({ level: 'warn', key: it.key, text: `${it.venue.name} is only partly accessible (${it.venue.access_notes || 'see venue notes'}). Which floor is ${name} on? Mark ♿ Yes, No, or 🧡.` });
       if (it.venue.wheelchair === 'Unknown') out.push({ level: 'warn', key: it.key, text: `Nobody has checked wheelchair access at ${it.venue.name}. Call them, ask the Signal chat, or mark 🧡.` });
     }
-    if (!it.venue && !isVirtual(it) && !it.wheelchair && !it.check_org) out.push({ level: 'tip', key: it.key, text: `${name}: the location isn't a saved venue, so access info won't fill in. Add the venue or set ♿ / 🧡.` });
-    if (/proceeds|donated|% of|percent of/i.test(it.details)) out.push({ level: 'tip', key: it.key, text: `${name}: keep fundraiser wording simple: "Benefits [whoever]".` });
-    if (it.kind === 'event' && !it.verified) out.push({ level: 'stop', key: it.key, text: `${name} isn't marked verified (date, time, organizer and access double-checked).` });
+    if (!it.venue && !isVirtual(it) && !it.wheelchair && !it.check_org) out.push({ level: 'tip', key: it.key, text: `${name}: the location isn't a saved venue, so accessibility won't fill in. Add the venue, or set ♿ or 🧡 on the event.` });
+    if (/proceeds|donated|% of|percent of/i.test(it.details)) out.push({ level: 'tip', key: it.key, text: `${name}: keep fundraiser wording simple: "Benefits [who it's for]".` });
+    if (it.kind === 'event' && !it.verified) out.push({ level: 'stop', key: it.key, text: `${name} isn't verified yet (date, time, host and accessibility confirmed).` });
   }
   const pages = paginate(r, picked);
   const daySlides = pages.reduce((n, d) => n + d.pages.length, 0);
   const total = daySlides + (r.settings.cover ? 1 : 0) + (r.settings.key ? 1 : 0) + (r.settings.cta ? 1 : 0);
   if (total > IG_MAX) out.push({ level: 'stop', text: `${total} slides. Instagram carousels hold ${IG_MAX}. Trim events or turn off a fixed slide.` });
-  for (const d of pages) if (d.pages.length >= 3) out.push({ level: 'tip', text: `${d.date}: ${d.pages.length} slides for one day. The doc aims for about ${TARGET_SLIDES_PER_DAY} a day on average.` });
+  for (const d of pages) if (d.pages.length >= 3) out.push({ level: 'tip', text: `${d.date}: ${d.pages.length} slides for one day. DCTE aims for about ${TARGET_SLIDES_PER_DAY} slides a day on average.` });
   return out;
 }
 

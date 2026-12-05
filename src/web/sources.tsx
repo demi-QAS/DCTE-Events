@@ -32,25 +32,25 @@ sources.get('/sources', any, async (c) => {
   return c.html(
     <AppPage title="Sources" user={c.get('user')} csrf={c.get('csrf')} active="/sources" flash={flashOf(c)} wide scripts={['sources.js']} reviewCount={await reviewCount()}>
       <div class="pagehead">
-        <div><div class="kicker">PLACES TO CHECK · FOR THE ROUNDUP OF</div><h1>{weekRange(week, 'en')}</h1></div>
+        <div><div class="kicker">SOURCES · FOR THE GUIDE COVERING</div><h1>{weekRange(week, 'en')}</h1></div>
         <div class="row weeknav">
           <a class="btn small ghost" href={`/sources?week=${addDays(week, -7)}`}>← Week before</a>
           <a class="btn small ghost" href={`/sources?week=${addDays(week, 7)}`}>Week after →</a>
           <a class="btn small" href={`/roundup/${week}`}>Go to this roundup</a>
         </div>
       </div>
-      <p>Open each source, add anything new on the <a href="/events/new">event form</a>, then tick it here. Ticks are per roundup week, so the list starts fresh every Thursday. Everyone on the team sees the same ticks.</p>
+      <p>These are the Instagram accounts and websites DCTE checks for events. Open one, look for events happening this week, and <a href="/events/new">add any you find</a>. Then check its box so the team knows it's done. The boxes clear when a new week starts.</p>
       <div class="meterbar" role="progressbar" aria-valuemin={0} aria-valuemax={list.length} aria-valuenow={done} aria-label="Sources checked this week"><i style={`width:${list.length ? Math.round((done / list.length) * 100) : 0}%`}></i><span>{done} of {list.length} checked</span></div>
       <section class="box">
         <div class="toolbar row">
           <label class="sub grow">Search <input type="search" id="sq" placeholder="Name, kind, notes…" /></label>
-          <label class="check slim"><input type="checkbox" id="unchecked" /> <span>Only not checked yet</span></label>
-          <label class="check slim"><input type="checkbox" id="due" data-today={dayName} /> <span>Only ones to check on {dayName}s</span></label>
+          <label class="check slim"><input type="checkbox" id="unchecked" /> <span>Hide sources already checked</span></label>
+          <label class="check slim"><input type="checkbox" id="due" data-today={dayName} /> <span>Only sources marked for {dayName}</span></label>
         </div>
         <div class="tablewrap">
           <table class="simple-a11y" id="sourcetable" data-week={week}>
-            <caption class="sr">Places to check for the roundup of {weekRange(week, 'en')}. Tick a box once you've checked that place.</caption>
-            <thead><tr><th scope="col">Checked</th><th scope="col">Name</th><th scope="col">What it is</th><th scope="col">Check on</th><th scope="col">Notes</th><th scope="col">Ticked by</th><th scope="col"><span class="sr">Edit</span></th></tr></thead>
+            <caption class="sr">Places to check for the roundup of {weekRange(week, 'en')}. Check a box once you've looked at that source.</caption>
+            <thead><tr><th scope="col">Checked</th><th scope="col">Name</th><th scope="col">What it is</th><th scope="col">Check on</th><th scope="col">Notes</th><th scope="col">Checked by</th><th scope="col"><span class="sr">Edit</span></th></tr></thead>
             <tbody>{list.map((r) => (
               <tr data-row data-search={`${r.name} ${r.kind} ${r.notes}`.toLowerCase()} data-day={(r.check_day || '').toLowerCase().slice(0, 3)} data-checked={r.checked_at ? '1' : ''}>
                 <td><input type="checkbox" data-source={r.id} checked={!!r.checked_at} aria-label={`Checked ${r.name}`} /></td>

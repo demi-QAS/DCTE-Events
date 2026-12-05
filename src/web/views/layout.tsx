@@ -1,6 +1,7 @@
 /** @jsxImportSource hono/jsx */
 import type { Child } from 'hono/jsx';
 import type { User } from '../auth.js';
+import { asset } from '../assets.js';
 
 const Head = (p: { title: string; csrf?: string; styles?: string[] }) => (
   <head>
@@ -9,8 +10,8 @@ const Head = (p: { title: string; csrf?: string; styles?: string[] }) => (
     <meta name="robots" content="noindex, nofollow" />
     {p.csrf && <meta name="csrf" content={p.csrf} />}
     <title>{p.title}</title>
-    {(p.styles ?? []).map((s) => <link rel="stylesheet" href={`/static/${s}`} />)}
-    <link rel="stylesheet" href="/static/guide.css" />
+    {(p.styles ?? []).map((s) => <link rel="stylesheet" href={asset(s)} />)}
+    <link rel="stylesheet" href={asset('guide.css')} />
   </head>
 );
 
@@ -36,7 +37,7 @@ export const ShorePage = (p: { title: string; children: Child; waves?: boolean; 
       <a class="skip" href="#main">Skip to content</a>
       {p.children}
       {p.waves !== false && <Waves />}
-      {(p.scripts ?? []).map((s) => <script src={`/static/${s}`} defer></script>)}
+      {(p.scripts ?? []).map((s) => <script src={asset(s)} defer></script>)}
     </body>
   </html>
 );
@@ -64,8 +65,8 @@ export const AppPage = (p: { title: string; user: User; csrf: string; active?: s
         {p.children}
       </main>
       <footer class="afoot">DC Trans Guide · built on The People's 990 Community Reports · Emoji graphics by Twemoji (CC-BY 4.0)</footer>
-      <script src="/static/common.js" defer></script>
-      {(p.scripts ?? []).map((s) => <script src={`/static/${s}`} defer></script>)}
+      <script src={asset('common.js')} defer></script>
+      {(p.scripts ?? []).map((s) => <script src={asset(s)} defer></script>)}
     </body>
   </html>
 );

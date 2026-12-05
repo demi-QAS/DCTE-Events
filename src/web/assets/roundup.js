@@ -49,11 +49,11 @@
   }
   function counts() {
     var n = document.querySelectorAll('[data-pick]:checked').length;
-    var pc = document.querySelector('[data-pickcount]'); if (pc) pc.textContent = n + ' picked';
+    var pc = document.querySelector('[data-pickcount]'); if (pc) pc.textContent = n + ' chosen';
     document.querySelectorAll('.dayblock').forEach(function (d) {
       var c = d.querySelectorAll('[data-pick]:checked').length;
       var el = d.querySelector('[data-daycount]');
-      if (el) el.textContent = c ? c + ' picked · ' + Math.ceil(c / 4) + ' slide' + (Math.ceil(c / 4) === 1 ? '' : 's') : '';
+      if (el) el.textContent = c ? c + ' chosen · ' + Math.ceil(c / 4) + ' slide' + (Math.ceil(c / 4) === 1 ? '' : 's') : '';
     });
   }
   counts();
@@ -105,9 +105,9 @@
   var stars = document.getElementById('tickstars');
   if (stars) stars.addEventListener('click', function () {
     var boxes = Array.prototype.filter.call(document.querySelectorAll('li.pick:not(.meh) [data-pick]'), function (b) { return !b.checked && b.closest('li').querySelector('b').textContent.indexOf('★') === 0; });
-    if (!boxes.length) { G.toast('Every ★ is already ticked.'); return; }
+    if (!boxes.length) { G.toast('All ★ events are already chosen.'); return; }
     boxes.forEach(function (b) { b.checked = true; b.dispatchEvent(new Event('change', { bubbles: true })); });
-    G.toast(boxes.length + ' ★ events ticked.');
+    G.toast(boxes.length + ' ★ events added.');
   });
 
   function filterList() {

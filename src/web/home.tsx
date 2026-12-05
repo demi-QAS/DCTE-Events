@@ -13,7 +13,7 @@ const C = {
     lang: 'en', other: 'es', otherLabel: 'Español',
     kicker: 'DC TRANS EXPANSIVE',
     title: 'DC Trans Guide',
-    lead: "Every week, DC Trans Expansive rounds up trans and queer community events around the DMV and posts them on Instagram. This site is where our volunteers keep the calendar and build that roundup.",
+    lead: "Every week, DC Trans Expansive rounds up trans and queer community events around the DMV and posts them on Instagram. This site is where our volunteers keep the calendar and make that weekly post.",
     follow: 'See this week\'s guide on Instagram',
     findTitle: 'Looking for something to do?',
     find: [
@@ -139,57 +139,62 @@ home.get('/', (c: Context) => {
 });
 
 const STEPS: [string, string, string[]][] = [
-  ['1', 'Check your sources', [
-    'Open Sources. It\'s DCTE\'s Places to Check list as a checklist for the coming roundup week (Thursday to Wednesday).',
-    'Open each one, add anything new, then tick it. Ticks reset every week and everyone sees them, so two people don\'t check the same place.',
-    '"Only ones to check on [today]" narrows the list to places with a set day, like As You Are on Wednesdays.',
+  ['1', 'Find this week\'s events', [
+    'Go to Sources in the top menu. It lists every Instagram account and website DCTE looks at to find events (the old "Places to Check" sheet).',
+    'Sources is set to one week of the guide: Thursday through the next Wednesday. Use "Week before" and "Week after" to change the week.',
+    'Open a source, look for events happening that week, and add any you find (step 2). Then check that source\'s box so the team knows it\'s done.',
+    'Everyone sees the same boxes, so nobody checks the same place twice. The boxes clear when a new week starts.',
+    'Some places post on a set day. "Only ones to check on [today]" shows just the places marked for today.',
   ]],
-  ['2', 'Add events', [
-    '"Add an event" walks you through six short waves with a live picture of the slide. "Quick add" puts everything on one page.',
-    'Write the title exactly as the organizers did. Put your clearer description in Subtitle.',
-    'Pick the venue from the list so its address and access fill in. A new name adds the venue for you (and puts it on Review).',
-    'Cost: pick the type and prices and the cost line writes itself ("Tickets $15 - $30", "Free, register in advance"). Type over it if you need different words.',
-    'If an event with the same name is already on that date, the app stops and asks before adding a duplicate.',
+  ['2', 'Add each event', [
+    'On the Events page, press "Add an event". It asks one question at a time and shows a preview of the slide as you type. To see the whole form at once, press "Quick add" instead.',
+    'Title: copy the event name exactly as the organizers wrote it. If the name needs explaining, put your description in Subtitle.',
+    'Venue: start typing the name and choose it from the list. The address and wheelchair access then fill in on their own. If the venue isn\'t on the list, type its full name; the app adds it as a new venue and lists it under Review so someone can fill in the details.',
+    'Cost: choose the price type and enter the amounts. The app writes the price line for the slide ("Tickets $15 - $30", "Free, register in advance"). You can change that wording.',
+    'If an event with the same name is already on that date, the app warns you before adding it again.',
   ]],
-  ['3', 'Check access', [
-    'Venues hold wheelchair access once. "Yes" puts ♿ on every event there. "Never mark accessible" (As You Are) locks it off.',
-    'Partly accessible venues need a call per event: which floor is it on? Mark ♿ Yes, No, or 🧡 Check with organizers. The roundup asks you right in the list.',
-    'Not sure? Call the venue, ask the Signal chat, check Google Maps photos, or use the organizer\'s contact form, then note who told you in Access notes.',
+  ['3', 'Check accessibility', [
+    'Each venue\'s wheelchair access is saved once, on that venue\'s page under Venues. It fills in for every event there.',
+    'Venues marked "Yes" get the ♿ symbol automatically. As You Are is set so it never gets ♿.',
+    'Some venues are only partly accessible (for example, the first floor is accessible but the bathrooms aren\'t). For an event at one of those, find out which floor it\'s on, then mark the event ♿ Yes, No, or 🧡 (check with organizers). The Roundup page reminds you when this is needed.',
+    'To find out: call the venue, ask in the Signal chat, look at photos on Google Maps, or message the organizer. Write who told you in Access notes.',
   ]],
-  ['4', 'Build the roundup', [
-    'Roundup opens on the coming week. Every event and recurring event for those seven days is listed; nothing is ticked for you. ★ marks recurring events that always go in.',
-    'Tick what goes in. Add a line for this week only if something changed ("Location changed", "Cash only"). Use ↑ ↓ to reorder within a day.',
-    'Tick "Verified" once you\'ve double-checked date, time, organizer and access against the source. The final download waits until everything picked is verified.',
-    'Watch the mix meter: it counts DCTE\'s priorities (trans-centered, BIPOC-centered, fundraisers, masked, community-centered) and slides per day.',
+  ['4', 'Choose the events for the post', [
+    'Go to Roundup. It opens on the next week of the guide and lists everything happening each day, including regular weekly and monthly events (marked ↻). Nothing is chosen until you choose it.',
+    'Check the box next to each event you want in the post. "Add all ★ events" adds the regular events DCTE always posts, like Trans Night.',
+    'If something is different this week ("Location changed", "Cash only"), type it in the extra line under that event. Use the ↑ and ↓ buttons to change the order within a day.',
+    'Before you download, compare each event\'s date, time, host and accessibility with where you found it, then check "Verified". The final download stays locked until every chosen event is verified.',
+    'The mix meter on the right counts how many chosen events are trans-centered, BIPOC-centered, fundraisers, masked and community-centered, so you can see the balance.',
   ]],
-  ['5', 'Pick the look and download', [
-    'Choose a theme or upload a photo (PNG or JPG). Drag "Darkness" until the text is easy to read.',
-    'English or Español: Spanish translates the fixed words, dates and prices. Event titles and organizer names stay as written.',
-    'Download the zip: Instagram slides, Stories versions, a print PDF, the caption and alt text for every slide. Days with nothing picked come out blank unless you hide them.',
+  ['5', 'Make the slides', [
+    'Choose a background: one of the color themes, or upload a photo (PNG or JPG). With a photo, move the "Darkness" slider until the text is easy to read.',
+    'Choose English or Español. Spanish translates the days, dates, prices and labels; event names and hosts stay as written.',
+    'Press "Download the package". You get a zip file with the Instagram slides, Story versions, a PDF for printing, the post caption, and a written description of every slide for people using screen readers (alt text).',
+    'A day with no events chosen gets a slide with just the date, unless you check "Hide days with no events".',
   ]],
-  ['6', 'Post, then mark it posted', [
-    'Upload the slides from the instagram folder in order. Paste caption.txt.',
-    'Add alt text to each image when you post (Instagram has an alt text option for each photo). The matching text for every slide is in alt-text.txt.',
-    'Back in the app, press "Mark this roundup posted" so those events don\'t sneak into next week.',
+  ['6', 'Post it', [
+    'On Instagram, upload the slides from the zip\'s "instagram" folder in number order, then paste the text from caption.txt.',
+    'Add alt text to each slide while posting (Instagram has an alt text option for each photo). Copy each slide\'s description from alt-text.txt.',
+    'Back in this app, press "Mark this roundup posted". Those events are then marked as posted, so they won\'t be chosen again next week.',
   ]],
 ];
 
 const MORE: [string, string][] = [
-  ['Recurring events', 'They live on the Recurring page and place themselves on the calendar ("1st Tuesday", "Last Saturday", "every Wednesday"). "Varies" and "Hiatus" ones don\'t. ★ Always include is the old Include X column.'],
-  ['Sharing', 'On Events, tick events and press "Share selected" for a public link with Add to Google Calendar buttons, a calendar file and a CSV. Google Sheets can pull that CSV live with =IMPORTDATA(). Links expire in 90 days and can be revoked under Share & subscribe.'],
-  ['Subscribe', 'Share & subscribe has one calendar link with every approved and posted event plus the ★ recurring ones. It works in Google Calendar, Apple Calendar and Outlook.'],
-  ['Venue addresses', 'Venues → "Suggest addresses" looks up the most-used venues with no address on OpenStreetMap; you tick the right ones. On a venue\'s own page, "Look up" does one at a time, and "Check on Google Maps" opens a search.'],
-  ['Review', 'Things the app couldn\'t decide on its own: schedule mismatches, new venues added from the event form. Fix the record, then tick it off.'],
-  ['Exports', 'Every list has a CSV download in the same columns as the standardized workbook, so the data is never stuck in here.'],
-  ['Signing in', 'Volunteers: your private link plus your phone number. If the link stops working, ask for a fresh one. Five wrong numbers lock a link. Only the admin can invite people, switch accounts off, delete things and change settings.'],
+  ['Regular events', 'Events that repeat ("1st Tuesday", "last Saturday", "every Wednesday") are on the Recurring page. They appear on the calendar and in Roundup automatically. ★ marks the ones DCTE always posts. Ones marked "Varies" or "Hiatus" don\'t appear automatically.'],
+  ['Sharing a list of events', 'On the Events page, check the events you want and press "Share selected". You get a link anyone can open: it shows those events with "Add to Google Calendar" buttons, plus a calendar file and a spreadsheet file. Links stop working after 90 days, and you can turn one off sooner under Share & subscribe.'],
+  ['Calendar subscription', 'Share & subscribe has one link that adds every approved and posted event, plus the ★ regular events, to Google Calendar, Apple Calendar or Outlook. It updates on its own.'],
+  ['Venue addresses', 'On the Venues page, "Suggest addresses" looks up addresses for the most-used venues that don\'t have one. Check the ones that are right, then save. On a single venue\'s page, "Look up" finds its address and "Check on Google Maps" opens a search so you can confirm it.'],
+  ['Review', 'The Review page lists things the app couldn\'t decide on its own, like a new venue added from the event form or two sources that disagree about when an event happens. Fix the record, then check the item off.'],
+  ['Downloading the data', 'Every list has a download button that saves a spreadsheet file (CSV) with the same columns as DCTE\'s workbook.'],
+  ['Signing in', 'Volunteers sign in with the private link from their invite plus their phone number. If your link stops working, ask for a new one. Only the admin can invite people, turn off accounts, delete things and change settings.'],
 ];
 
 home.get('/help', (c) => c.html(
   <ShorePage title="How it works" waves={false}>
     <main class="home helpdoc" id="main">
       <nav class="homenav" aria-label="Page"><a href="/">Home</a>{getCookie(c, 'guide_session') ? <a href="/events">Go to the workspace</a> : <a href="/login">Admin sign-in</a>}</nav>
-      <header><div class="kicker">DC TRANS GUIDE · HELP</div><h1>How the weekly roundup works</h1>
-        <p class="lead">Six steps, about the same order DCTE has always done it, minus the copying and pasting.</p></header>
+      <header><div class="kicker">DC TRANS GUIDE · HELP</div><h1>How to make the weekly guide</h1>
+        <p class="lead">Each week, DCTE posts a set of slides on Instagram listing trans and queer events for the coming Thursday through Wednesday. These six steps take you from finding events to posting the slides.</p></header>
       <nav class="box toc" aria-label="On this page"><ol>{STEPS.map(([n, t]) => <li><a href={`#step-${n}`}>{t}</a></li>)}<li><a href="#more">Everything else</a></li></ol></nav>
       {STEPS.map(([n, t, items]) => (
         <section class="box" id={`step-${n}`} aria-labelledby={`h-${n}`}>

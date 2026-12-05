@@ -27,8 +27,8 @@ const Q = (p: { label: string; help?: string; children: any; for?: string; group
 
 function Screen(p: { id: string; n: number; total: number; title: string; kicker: string; children: any; back?: string; next?: string; last?: boolean }) {
   return (
-    <section class="screen" id={p.id} data-kicker={`WAVE ${p.n} OF ${p.total} · ${p.kicker}`}>
-      <div class="wave-head"><div class="kicker">WAVE {p.n} OF {p.total}</div><h2>{p.title}</h2></div>
+    <section class="screen" id={p.id} data-kicker={`STEP ${p.n} OF ${p.total} · ${p.kicker}`}>
+      <div class="wave-head"><div class="kicker">STEP {p.n} OF {p.total}</div><h2>{p.title}</h2></div>
       {p.children}
       <div class="wave-end noprint tide-only">
         {p.next && <a class="btn" href={`#${p.next}`}>Next</a>}
@@ -131,7 +131,7 @@ export function EventForm(p: { row: Row; venues: Venue[]; csrf: string; action: 
           <Screen id="w6" n={6} total={total} kicker="CHECK" title="Check it before it goes in" back="w5">
             {p.recurring ? <>
               <Q label="Status" group><Chips name="active" options={ACTIVE} value={v(r, 'active') || 'Active'} /></Q>
-              <Toggle name="always_include" label="Always include in roundups" on={!!Number(r.always_include)} hint='The old "Include X" column. Otherwise recurring events stay unticked unless someone picks them.' />
+              <Toggle name="always_include" label="★ Always include in the weekly post" on={!!Number(r.always_include)} hint='The old "Include X" column. Otherwise recurring events stay unticked unless someone picks them.' />
             </> : <>
               <Q label="Status" group><Chips name="status" options={STATUSES} value={v(r, 'status') || 'Found'} /></Q>
               <Toggle name="verified" label="Verified" on={!!Number(r.verified)} hint="Date, time, organizer and access double-checked against the source." />

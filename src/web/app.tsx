@@ -31,7 +31,9 @@ app.use('*', async (c, next) => {
 app.get('/static/*', (c) => {
   const f = STATIC[c.req.path.slice('/static/'.length)];
   if (!f) return c.text('Not found', 404);
-  return c.body(f.body as Uint8Array<ArrayBuffer>, 200, { 'Content-Type': f.type, 'Cache-Control': f.type.startsWith('font') || c.req.path.includes('/vendor/') ? 'public, max-age=31536000, immutable' : 'public, max-age=300' });
+  // Fingerprinted links (?v=…) and fonts never change at that address, so they can be cached for a year.
+  const forever = !!c.req.query('v') || f.type.startsWith('font');
+  return c.body(f.body as Uint8Array<ArrayBuffer>, 200, { 'Content-Type': f.type, 'Cache-Control': forever ? 'public, max-age=31536000, immutable' : 'public, max-age=60' });
 });
 app.get('/healthz', (c) => c.text('ok'));
 app.get('/robots.txt', (c) => c.text('User-agent: *\nDisallow: /\n'));

@@ -27,7 +27,7 @@ places.get('/venues', any, async (c) => {
   return c.html(
     <AppPage title="Venues" user={c.get('user')} csrf={c.get('csrf')} active="/venues" flash={flashOf(c)} wide scripts={['vendor/tabulator.min.js', 'vendor/leaflet.js', 'venues.js']} styles={['vendor/tabulator.min.css', 'vendor/leaflet.css']} reviewCount={await reviewCount()}>
       <div class="pagehead"><h1>Venues</h1><div class="row"><a class="btn plum" href="/venues/new">+ Add a venue</a><a class="btn ghost" href="/export/venues.csv">Download CSV</a></div></div>
-      <p class="muted">Access info, the address and the website live here once and fill into every event at the venue. DCTE's own notes are the source of truth.</p>
+      <p class="muted">Every place events happen. Each venue's address, website and wheelchair access are saved here once and fill in for every event there.</p>
       <div class="tiles">
         <div class="tile"><div class="n">{venues.length}</div><div class="l">venues</div></div>
         <div class="tile"><div class="n">{venues.filter((v) => v.wheelchair === 'Unknown').length}</div><div class="l">wheelchair access unknown</div></div>
@@ -41,16 +41,16 @@ places.get('/venues', any, async (c) => {
           <label class="check slim"><input type="checkbox" id="noaddr" /> <span>Only venues with no address</span></label>
           <label class="check slim"><input type="checkbox" id="unknownacc" /> <span>Only unknown wheelchair access</span></label>
           <a class="simplelink" href="/simple/venues">Simple table (keyboard, screen reader)</a>
-          <button class="btn small" id="suggest" type="button">Suggest addresses for the 15 most-used ones missing</button>
+          <button class="btn small" id="suggest" type="button">Find addresses for 15 venues missing one</button>
         </div>
         <div id="table"></div>
       </section>
       <dialog id="suggestdlg" class="dlg wide-dlg" aria-labelledby="sugtitle">
         <h2 id="sugtitle">Address suggestions</h2>
-        <p>From OpenStreetMap. Nothing is saved until you tick it and press "Save the ticked ones". Check anything that looks off with the Google Maps link.</p>
+        <p>These addresses come from OpenStreetMap, a free online map. Check the box next to each one that's right, then press "Save the checked ones". Use the Google Maps link to double-check any you're unsure of. Nothing is saved until you press save.</p>
         <p class="muted" data-sugstatus aria-live="polite"></p>
         <div class="tablewrap"><table class="list"><thead><tr><th scope="col">Use</th><th scope="col">Venue</th><th scope="col">Suggested address</th><th scope="col">Check</th></tr></thead><tbody data-sugrows></tbody></table></div>
-        <div class="row"><button class="btn plum" type="button" id="sugsave">Save the ticked ones</button><button class="btn ghost" type="button" id="sugclose">Close</button></div>
+        <div class="row"><button class="btn plum" type="button" id="sugsave">Save the checked ones</button><button class="btn ghost" type="button" id="sugclose">Close</button></div>
         <p class="muted small">Address data © OpenStreetMap contributors.</p>
       </dialog>
       <section data-panel="map" class="box" hidden>
@@ -75,7 +75,7 @@ async function venuePage(c: Context, row: Record<string, any>, mode: 'new' | 'ed
         <div class="stack">
           {mode === 'edit' && <section class="box" id="finder" data-venue={row.id}>
             <h2>Find the address</h2>
-            <p>Look it up on OpenStreetMap, then pick the right one. It fills the address and the map pin; press Save venue to keep it.</p>
+            <p>Search a free online map (OpenStreetMap) for this venue. If one of the results is right, press "Use this", then "Save venue".</p>
             <div class="row"><button class="btn small" type="button" id="findaddr">Look up "{row.name}"</button>
               <a class="btn small ghost" href={googleMapsLink(row.name, row.address ?? '')} target="_blank" rel="noopener">Check on Google Maps ↗</a></div>
             <ul class="plain" data-candidates aria-live="polite"></ul>
@@ -151,7 +151,7 @@ places.get('/review', any, async (c) => {
   return c.html(
     <AppPage title="Review" user={c.get('user')} csrf={c.get('csrf')} active="/review" flash={flashOf(c)} scripts={['review.js']} reviewCount={await reviewCount()}>
       <div class="pagehead"><h1>Review</h1><div class="row"><a class={`btn small ${show === 'open' ? '' : 'ghost'}`} href="/review">Still open</a><a class={`btn small ${show === 'all' ? '' : 'ghost'}`} href="/review?show=all">Everything</a></div></div>
-      <p class="muted">Things the import couldn't decide on its own, plus new venues added from the event form. Nothing here was guessed into the data. Fix the record, then tick it off.</p>
+      <p class="muted">Things that need a person to decide: new venues added from the event form, and events where two sources disagree about when they happen. Fix the record, then check the item off.</p>
       {areas.map((a) => (
         <section class="box">
           <h2>{a} <span class="muted">({rows.filter((r) => r.area === a).length})</span></h2>

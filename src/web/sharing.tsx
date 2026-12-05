@@ -47,7 +47,7 @@ sharing.get('/shares', any, async (c) => {
         </section>
         <section class="box">
           <h2>Share links</h2>
-          <p>Make one from the <a href="/events">events list</a>: tick events, then "Share selected". Each link is a read-only page with Add to Google Calendar buttons, a calendar file and a CSV.</p>
+          <p>To make one, go to the <a href="/events">Events page</a>, check the events you want, and press "Share selected". Each link opens a page anyone can view (but not change), with Add to Google Calendar buttons, a calendar file and a CSV.</p>
           {shares.length ? <div class="tablewrap"><table class="list">
             <thead><tr><th>Title</th><th>Events</th><th>Made by</th><th>Views</th><th><span class="sr">Actions</span></th></tr></thead>
             <tbody>{shares.map((s) => (

@@ -30,3 +30,9 @@ export const STATIC: Record<string, { body: Buffer; type: string }> = {
   'fonts/dmmono-500.woff2': { body: font('@fontsource/dm-mono', 'dm-mono-latin-500-normal.woff2'), type: 'font/woff2' },
   'fonts/lilita-400.woff2': { body: font('@fontsource/lilita-one', 'lilita-one-latin-400-normal.woff2'), type: 'font/woff2' },
 };
+
+// Every link to a stylesheet or script carries a fingerprint of the file (?v=…), so a new deploy means new
+// addresses and no cache (the browser's or Cloudflare's) can serve an old copy.
+import { createHash } from 'node:crypto';
+const FINGERPRINT = Object.fromEntries(Object.entries(STATIC).map(([k, f]) => [k, createHash('sha256').update(f.body).digest('hex').slice(0, 12)]));
+export const asset = (name: string) => `/static/${name}${FINGERPRINT[name] ? `?v=${FINGERPRINT[name]}` : ''}`;

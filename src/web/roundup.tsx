@@ -48,20 +48,20 @@ roundup.get('/roundup/:week', any, async (c) => {
       {r.posted_at && <div class="banner">Marked posted on {r.posted_at.slice(0, 10)}. You can still change it and download again.</div>}
 
       <div class="steps3">
-        <a href="#pick" class="on">1 · Pick events</a><a href="#look">2 · Pick the look</a><a href="#get">3 · Check &amp; download</a>
+        <a href="#pick" class="on">1 · Choose events</a><a href="#look">2 · Pick the look</a><a href="#get">3 · Check &amp; download</a>
       </div>
 
       <div class="rgrid">
         <section class="box" id="pick">
-          <h2>1 · Pick events <span class="muted" data-pickcount>{chosen.length} picked</span></h2>
-          <p class="muted">Everything on the calendar this week. Recurring events are marked ↻ and ones marked "Always include" have a ★. Nothing is ticked for you. <a href={`/events/new?date=${w}`}>Add an event</a> if something's missing.</p>
-          <div class="row filters"><button type="button" class="btn small" id="tickstars">Tick every ★</button><label class="check slim"><input type="checkbox" id="onlypicked" /> <span>Only show picked</span></label><label class="check slim"><input type="checkbox" id="hidefound" /> <span>Hide skipped-looking (recurring, not ★)</span></label></div>
+          <h2>1 · Choose events <span class="muted" data-pickcount>{chosen.length} chosen</span></h2>
+          <p class="muted">Everything happening this week, day by day. Check the box next to each event you want in the post. Regular events are marked ↻; ★ means DCTE always posts it. Nothing is chosen until you choose it. <a href={`/events/new?date=${w}`}>Add an event</a> if something's missing.</p>
+          <div class="row filters"><button type="button" class="btn small" id="tickstars">Add all ★ events</button><label class="check slim"><input type="checkbox" id="onlypicked" /> <span>Show only chosen events</span></label><label class="check slim"><input type="checkbox" id="hidefound" /> <span>Hide regular events without a ★</span></label></div>
           {days.map((d) => {
             const its = all.filter((i) => i.date === d);
             return (
               <div class="dayblock" data-day={d}>
                 <h3>{longDate(d, 'en')} <span class="muted" data-daycount={d}></span></h3>
-                {!its.length && <p class="muted">Nothing on the calendar. This day's slide will be blank{s.hideEmpty ? ' (hidden: "hide empty days" is on)' : ''}.</p>}
+                {!its.length && <p class="muted">Nothing on the calendar this day. Its slide will show only the date{s.hideEmpty ? ' (or be left out, because "Hide days with no events" is on)' : ''}.</p>}
                 <ul class="picklist">{its.map((it) => {
                   const p = picked.get(it.key);
                   const flags = ch.filter((x) => x.key === it.key);
@@ -78,7 +78,7 @@ roundup.get('/roundup/:week', any, async (c) => {
                       </label>
                       <div class="pickmore" hidden={!p}>
                         <div class="row">
-                          {it.kind === 'event' && <label class="check slim"><input type="checkbox" data-verify={it.source_id} checked={!!it.verified} /> <span>Verified (date, time, organizer, access)</span></label>}
+                          {it.kind === 'event' && <label class="check slim"><input type="checkbox" data-verify={it.source_id} checked={!!it.verified} /> <span>Verified: I checked the date, time, host and accessibility</span></label>}
                           {it.kind === 'event' && it.venue?.wheelchair === 'Partial' && !it.wheelchair && <span class="row access-q">♿ at {it.venue.name}? <button class="btn small ghost" data-wheel={it.source_id} data-v="Yes">Yes, accessible floor</button><button class="btn small ghost" data-wheel={it.source_id} data-v="No">No</button><button class="btn small ghost" data-check={it.source_id}>🧡 Check with organizers</button></span>}
                           <a class="small" href={it.kind === 'event' ? `/events/${it.source_id}` : `/recurring/${it.source_id}`} target="_blank" rel="noopener">Edit ↗</a>
                         </div>
@@ -97,7 +97,7 @@ roundup.get('/roundup/:week', any, async (c) => {
         <aside class="rside">
           <section class="box sticky" id="mix" aria-live="polite">
             <h2>Mix meter</h2>
-            <p class="muted">DCTE's priority list, counted for what's picked.</p>
+            <p class="muted">How the chosen events line up with DCTE's priorities.</p>
             <div class="meter">
               {m.rows.map((row) => <div class={`mrow${row.priority ? ' pri' : ''}`}><span>{row.priority ? `${row.priority}. ` : ''}{row.label}</span><b>{row.n}</b><i style={`width:${m.total ? Math.round((row.n / m.total) * 100) : 0}%`}></i></div>)}
             </div>
@@ -108,7 +108,7 @@ roundup.get('/roundup/:week', any, async (c) => {
             </div>
             <p class="small">Day slides average <b>{m.avgPerDay}</b> a day (the doc aims for about 1.5).{m.busiestVenue ? ` Most-used venue: ${m.busiestVenue}.` : ''}</p>
             <div class="perday">{m.perDay.map((d) => <span title={longDate(d.date, 'en')}><b>{dayName(d.date, 'en').slice(0, 3)}</b> {d.events}/{d.slides}▭</span>)}</div>
-            <p class="muted small">events / slides per day</p>
+            <p class="muted small">Each day: events chosen / slides it will take</p>
           </section>
         </aside>
       </div>
@@ -120,7 +120,7 @@ roundup.get('/roundup/:week', any, async (c) => {
             {THEME_KEYS.map((k) => <label class="themecard"><input type="radio" name="theme" value={k} checked={s.theme === k} /><span><i class={`swatch t-${k}`}></i>{THEMES[k].label}</span></label>)}
           </div>
           <div class="bgpick" hidden={s.theme !== 'photo'}>
-            <p><b>Background photo.</b> PNG or JPG, up to 8 MB. A dark layer keeps the text readable; slide it to taste.</p>
+            <p><b>Background photo.</b> PNG or JPG, up to 8 MB. The app darkens the photo so the text stays readable; move the "Darkness" slider until it looks right.</p>
             <div class="thumbs">{uploads.map((u) => <label class="thumb pickable"><input type="radio" name="background" value={u.id} checked={s.background === u.id} /><img src={`/uploads/${u.id}`} alt={u.label || 'Background photo'} loading="lazy" /></label>)}</div>
             <label class="filepick">Upload a photo<input type="file" accept="image/png,image/jpeg" id="bgfile" /></label>
             <label class="sub">Darkness <input type="range" name="overlay" min="0.2" max="0.85" step="0.05" value={String(s.overlay)} /></label>
@@ -139,8 +139,8 @@ roundup.get('/roundup/:week', any, async (c) => {
             <label class="check slim"><input type="checkbox" name="cover" checked={s.cover} /> <span>Cover slide</span></label>
             <label class="check slim"><input type="checkbox" name="key" checked={s.key} /> <span>Accessibility key</span></label>
             <label class="check slim"><input type="checkbox" name="cta" checked={s.cta} /> <span>Closing "follow us" slide</span></label>
-            <label class="check slim"><input type="checkbox" name="hideEmpty" checked={s.hideEmpty} /> <span>Hide days with nothing picked</span></label>
-            <label class="check slim"><input type="checkbox" name="stories" checked={s.stories} /> <span>Also make Stories (9:16)</span></label>
+            <label class="check slim"><input type="checkbox" name="hideEmpty" checked={s.hideEmpty} /> <span>Hide days with no events</span></label>
+            <label class="check slim"><input type="checkbox" name="stories" checked={s.stories} /> <span>Also make Instagram Story versions</span></label>
           </div>
           <div class="row">
             <label class="sub">Handle in the corner<input type="text" name="handle" value={s.handle} maxlength={40} /></label>
@@ -157,20 +157,20 @@ roundup.get('/roundup/:week', any, async (c) => {
         {ch.filter((x) => x.level === 'stop').length > 0 ? (
           <div class="alert"><b>To fix before the final download:</b>
             <ul>{ch.filter((x) => x.level === 'stop' && !x.text.includes('marked verified')).map((x) => <li>{x.text}</li>)}
-              {ch.some((x) => x.text.includes('marked verified')) && <li>{ch.filter((x) => x.text.includes('marked verified')).length} picked events aren't marked verified yet. Tick "Verified" on each one in step 1 once you've double-checked it.</li>}</ul>
+              {ch.some((x) => x.text.includes('marked verified')) && <li>{ch.filter((x) => x.text.includes('marked verified')).length} chosen events aren't verified yet. In step 1, check "Verified" on each one after you've confirmed its details.</li>}</ul>
             You can still download a draft to look at.</div>
-        ) : chosen.length ? <div class="flash">Everything picked is verified and complete. 🎉</div> : <p class="muted">Pick some events first.</p>}
+        ) : chosen.length ? <div class="flash">Every chosen event is verified and complete. 🎉</div> : <p class="muted">Choose some events in step 1 first.</p>}
         {ch.filter((x) => x.level === 'warn' && !x.key).map((x) => <p class="notice">{x.text}</p>)}
         <div class="row">
           <a class={`btn plum${ch.some((x) => x.level === 'stop') ? ' disabled' : ''}`} href={ch.some((x) => x.level === 'stop') ? '#get' : `/roundup/${w}/package.zip`} aria-disabled={ch.some((x) => x.level === 'stop') ? 'true' : undefined}>Download the package (.zip)</a>
           <a class="btn ghost" href={`/roundup/${w}/package.zip?draft=1`}>Download a draft</a>
           <a class="btn ghost" href={`/roundup/${w}/roundup.pdf`}>Just the PDF</a>
         </div>
-        <p class="muted">The zip has every slide as a PNG for Instagram (1080 × 1350), Stories versions (1080 × 1920), a print-ready PDF, the caption and alt text for each slide.</p>
+        <p class="muted">The zip file has: the slides for your Instagram post, Story versions, a PDF for printing, the post caption, and a written description of each slide for screen readers (alt text).</p>
         <div class="cols">
           <div><h3><label for="caption">Caption</label></h3><textarea class="captionbox" readonly id="caption">{caption(r, await slideSpecs(r))}</textarea><button class="btn small ghost" data-copy-from="caption">Copy caption</button></div>
-          <div><h3>After you post</h3><p>Mark everything posted so it won't sneak into next week's roundup.</p>
-            <form method="post" action={`/roundup/${w}/posted`}><Csrf v={c.get('csrf')} /><button class="btn" data-confirm="Mark every one-off event in this roundup as Posted?">Mark this roundup posted</button></form></div>
+          <div><h3>After you post</h3><p>Once it's on Instagram, press this. It marks these events as posted so they aren't chosen again next week.</p>
+            <form method="post" action={`/roundup/${w}/posted`}><Csrf v={c.get('csrf')} /><button class="btn" data-confirm="Mark the events in this post as posted?">Mark this roundup posted</button></form></div>
         </div>
       </section>
     </AppPage>,

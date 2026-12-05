@@ -63,7 +63,7 @@ events.get('/events', any, async (c) => {
         <div class="row">
           <a class="btn plum" href="/events/new">+ Add an event</a>
           <a class="btn ghost" href="/events/new?quick=1">Quick add</a>
-          <a class="btn ghost" href="/roundup">Build this week's roundup</a>
+          <a class="btn ghost" href="/roundup">Make this week's post</a>
         </div>
       </div>
       <div class="tabs" role="tablist">
@@ -75,26 +75,26 @@ events.get('/events', any, async (c) => {
           <label class="sub">From <input type="date" id="from" /></label>
           <label class="sub">To <input type="date" id="to" /></label>
           <div class="row quick">
-            <button class="btn small ghost" data-range="week">This roundup week</button>
+            <button class="btn small ghost" data-range="week">Next guide week</button>
             <button class="btn small ghost" data-range="next">Next 90 days</button>
             <button class="btn small ghost" data-range="past">Past 90 days</button>
             <button class="btn small ghost" data-range="all">Everything</button>
           </div>
           <label class="sub grow">Search <input type="search" id="q" placeholder="Title, venue, organizer…" /></label>
-          <label class="check slim"><input type="checkbox" id="withrec" /> <span>Show recurring</span></label>
+          <label class="check slim"><input type="checkbox" id="withrec" /> <span>Include regular events</span></label>
         </div>
         <div class="toolbar row">
           <span class="muted" id="selcount">0 selected</span>
           <button class="btn small" id="share" disabled>Share selected</button>
-          <button class="btn small ghost" id="dlcsv">Download CSV (what's shown)</button>
+          <button class="btn small ghost" id="dlcsv">Download this list (CSV)</button>
           <a class="btn small ghost" href="/export/events.csv">Download all events (workbook columns)</a>
-          <span class="muted">Click a cell to edit it. Changes save on their own.</span>
+          <span class="muted">Click any cell to change it. Changes save automatically.</span>
           <a class="simplelink" href="/simple/events">Using a keyboard or screen reader? Open the simple table</a>
         </div>
         <div id="table"></div>
       </section>
       <section data-panel="calendar" class="box" hidden>
-        <p class="muted">Solid: one-off events. Striped: recurring. Plum outline: posted. Click an event to open it, or an empty spot on a day to add one there.</p>
+        <p class="muted">Solid: one-time events. Striped: regular events. Purple outline: already posted. Click an event to open it, or click an empty spot on a day to add an event on that day.</p>
         <div id="calendar"></div>
       </section>
       <dialog id="sharedlg" class="dlg">
@@ -103,8 +103,8 @@ events.get('/events', any, async (c) => {
           <label class="sub">Title people will see<input type="text" id="sharetitle" value="Events from DC Trans Expansive" maxlength={120} /></label>
           <div id="shareout" class="stack" hidden>
             <div class="linkbox"><input readonly id="shareurl" aria-label="Share link" /><button class="btn small" type="button" data-copy-from="shareurl">Copy</button></div>
-            <p>Anyone with the link sees a read-only list with "Add to Google Calendar" buttons, plus a calendar file and a CSV. It stops working in 90 days, or sooner if you revoke it under Share &amp; subscribe.</p>
-            <p><b>Google Sheets:</b> paste this into cell A1 and the list stays in sync:</p>
+            <p>Anyone with this link can see these events (but not change them), add them to Google Calendar, or download them. The link stops working after 90 days. To turn it off sooner, go to Share &amp; subscribe.</p>
+            <p><b>Want it in Google Sheets?</b> Paste this into cell A1 of a blank sheet. The sheet keeps itself up to date.</p>
             <div class="linkbox"><input readonly id="sheetsformula" aria-label="Google Sheets formula" /><button class="btn small" type="button" data-copy-from="sheetsformula">Copy</button></div>
           </div>
           <div class="row"><button class="btn" type="button" id="makeshare">Make the link</button><button class="btn ghost" value="close">Close</button></div>
@@ -188,7 +188,7 @@ events.get('/recurring', any, async (c) => c.html(
   <AppPage title="Recurring events" user={c.get('user')} csrf={c.get('csrf')} active="/recurring" flash={flashOf(c)} wide scripts={['vendor/tabulator.min.js', 'recurring.js']} styles={['vendor/tabulator.min.css']} reviewCount={await reviewCount()}>
     <div class="pagehead"><h1>Recurring events</h1><div class="row"><a class="btn plum" href="/recurring/new">+ Add a recurring event</a><a class="btn ghost" href="/export/recurring.csv">Download CSV</a></div></div>
     <p><a class="simplelink" href="/simple/recurring">Using a keyboard or screen reader? Open the simple table</a></p>
-    <p class="muted">These fill themselves into the calendar and the roundup list each week. "Always include" ones come pre-ticked in spirit: they show as recommended. Varies and Hiatus ones never place themselves.</p>
+    <p class="muted">Events that repeat on a schedule. They appear on the calendar and in Roundup automatically. ★ "Always include" marks the ones DCTE posts every time. Events set to "Varies" or "Hiatus" don't appear automatically.</p>
     <section class="box"><div id="table"></div></section>
   </AppPage>,
 ));
