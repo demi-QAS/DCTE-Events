@@ -11,7 +11,11 @@ Reports (server, sign-in, security, backups, The Tide), with Stomping Grounds' v
 - **Venues**: access info lives once per venue and fills into every event there. "Never mark accessible" locks ♿ off (As You Are). Map of every venue.
 - **Roundup**: pick the week (Thursday to Wednesday), tick recurring and one-off events, add a line for this week, reorder. The Tips & Tricks rules are checked as you go. The mix meter counts DCTE's priority list. Pick a People's 990 theme or upload a photo, English or Spanish. Download a zip: Instagram PNGs (1080 × 1350), Stories (1080 × 1920), a print PDF, the caption and alt text. A day with nothing picked comes out as a blank day slide (or hidden, your choice).
 - **Share & subscribe**: tick events and get a read-only link with Add to Google Calendar buttons, a .ics file and a CSV (which Google Sheets can pull live with `=IMPORTDATA()`). One calendar subscribe link for the whole guide.
+- **Sources**: DCTE's "Places to Check" as a weekly checklist. Ticks reset every roundup week; everyone sees who checked what. "Only ones to check today" for places with a set day.
 - **Review**: everything the import couldn't decide on its own.
+- **Venue addresses and links**: each venue has an address, website and Instagram. "Suggest addresses" asks OpenStreetMap for the most-used venues with no address; you tick the right ones. Share pages link venue names to their site and add a directions link.
+- **Home and Help** (public): what the guide is, the accessibility key, how organizers get listed, and the weekly workflow step by step. English and Spanish.
+- **Accessibility**: labeled forms, skip links, keyboard-friendly checklists, plain-table views of every list (`/simple/events`, `/simple/recurring`, `/simple/venues`), alt text for every slide. Checked with axe-core (WCAG 2.2 AA rules): every page we wrote passes. The spreadsheet-style lists (Tabulator) and calendar (FullCalendar) have known ARIA gaps in those libraries, which is why the simple tables exist.
 
 ## Who can do what
 
@@ -45,6 +49,9 @@ See **DEPLOY.md**. Railway, from a private GitHub repo, with a volume at `/data`
 - `src/domain/items.ts`: recurring rules → dated items.
 - `src/render/slides.ts`: themes and slide layouts (Satori + resvg, no browser).
 - `src/domain/shares.ts`: share links, the subscribe feed, .ics, Google Calendar links, CSV.
+- `src/domain/geocode.ts`: address suggestions (OpenStreetMap Nominatim).
+- `src/cli/patches.ts` + `seed/patches/`: one-time data fixes for a live database. Each runs once and only fills blanks.
+- `src/web/home.tsx`: the public home page and Help (all copy, both languages, lives here).
 
 ## Credits and licenses
 

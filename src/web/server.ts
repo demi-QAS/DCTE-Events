@@ -34,6 +34,11 @@ if (process.env.GUIDE_SEED_FILE && !(await getMeta('seeded_at'))) {
   if (r.status !== 0) console.error('Seed import failed; the app starts empty.');
   else await setMeta('seeded_at', new Date().toISOString());
 }
+// One-time fixes for data that's already live (seed/patches). Each runs once.
+{
+  const { applyPatches } = await import('../cli/patches.js');
+  await applyPatches(process.env.GUIDE_PATCH_DIR ?? 'seed/patches').catch((e) => console.error('Patch failed:', e.message));
+}
 
 const sweep = () => db.run('DELETE FROM sessions WHERE expires_at < ?', new Date().toISOString());
 await sweep();

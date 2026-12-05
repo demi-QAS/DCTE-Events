@@ -16,9 +16,9 @@ await db.tx(async () => {
   if (flag === '--replace') for (const t of ['roundup_items', 'events', 'recurring', 'venues', 'organizers', 'review']) await db.run(`DELETE FROM ${t}`);
   let n = { venues: 0, events: 0, recurring: 0, organizers: 0, review: 0 };
   for (const v of seed.venues) {
-    const r = await db.run(`INSERT OR IGNORE INTO venues (id, name, address, lat, lng, wheelchair, never_accessible, asl, access_notes, access_source, access_checked, metro, instagram, source, notes)
-      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`, v.id, v.name, s(v.address), num(v.lat), num(v.lng), v.wheelchair || 'Unknown', yes(v.never_accessible), yes(v.asl),
-      s(v.access_notes), s(v.access_source), s(v.access_checked), s(v.metro), s(v.instagram), s(v.source), s(v.notes));
+    const r = await db.run(`INSERT OR IGNORE INTO venues (id, name, address, lat, lng, wheelchair, never_accessible, asl, access_notes, access_source, access_checked, metro, website, instagram, source, notes)
+      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`, v.id, v.name, s(v.address), num(v.lat), num(v.lng), v.wheelchair || 'Unknown', yes(v.never_accessible), yes(v.asl),
+      s(v.access_notes), s(v.access_source), s(v.access_checked), s(v.metro), s(v.website), s(v.instagram), s(v.source), s(v.notes));
     n.venues += r.changes;
   }
   for (const e of seed.events) {
@@ -42,8 +42,8 @@ await db.tx(async () => {
     n.recurring += r.changes;
   }
   for (const o of seed.organizers) {
-    const r = await db.run('INSERT OR IGNORE INTO organizers (id, name, link, instagram, kind, vetted, check_day, notes) VALUES (?,?,?,?,?,?,?,?)',
-      o.id, o.name, s(o.link), s(o.instagram), s(o.kind), yes(o.vetted), s(o.check_day), s(o.notes));
+    const r = await db.run('INSERT OR IGNORE INTO organizers (id, name, link, kind, vetted, check_day, notes) VALUES (?,?,?,?,?,?,?)',
+      o.id, o.name, s(o.link), s(o.kind), yes(o.vetted), s(o.check_day), s(o.notes));
     n.organizers += r.changes;
   }
   if (flag === '--replace' || !(await db.get('SELECT 1 FROM review LIMIT 1'))) {

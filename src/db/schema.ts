@@ -51,6 +51,7 @@ CREATE TABLE IF NOT EXISTS venues (
   access_source TEXT NOT NULL DEFAULT '',
   access_checked TEXT NOT NULL DEFAULT '',
   metro TEXT NOT NULL DEFAULT '',
+  website TEXT NOT NULL DEFAULT '',
   instagram TEXT NOT NULL DEFAULT '',
   source TEXT NOT NULL DEFAULT '',
   notes TEXT NOT NULL DEFAULT '',
@@ -138,11 +139,19 @@ CREATE TABLE IF NOT EXISTS organizers (
   id TEXT PRIMARY KEY,
   name TEXT NOT NULL,
   link TEXT NOT NULL DEFAULT '',
-  instagram TEXT NOT NULL DEFAULT '',
   kind TEXT NOT NULL DEFAULT '',
   vetted INTEGER NOT NULL DEFAULT 1,
   check_day TEXT NOT NULL DEFAULT '',
   notes TEXT NOT NULL DEFAULT ''
+);
+
+-- The weekly "Places to Check" sweep: which sources someone has looked at for a given roundup week.
+CREATE TABLE IF NOT EXISTS source_checks (
+  week_start TEXT NOT NULL,
+  organizer_id TEXT NOT NULL,
+  checked_by TEXT NOT NULL,
+  checked_at TEXT NOT NULL DEFAULT (datetime('now')),
+  PRIMARY KEY (week_start, organizer_id)
 );
 
 CREATE TABLE IF NOT EXISTS review (

@@ -6,6 +6,7 @@ import { AppPage, ShorePage, Csrf, type Flash } from './views/layout.js';
 import { requireUser, actorOf } from './auth.js';
 import { createShare, listShares, revokeShare, openShare, feedToken, checkFeedToken, feedItems, ics, googleLink, itemsCsv } from '../domain/shares.js';
 import { publicUrl } from '../email/gmail.js';
+import { googleMapsLink } from '../domain/geocode.js';
 import { reviewCount } from './events.js';
 import { longDate, timeLine, locationLine, costLine, detailLine, hostLine, iconString, isoDay } from '../domain/format.js';
 
@@ -48,7 +49,7 @@ sharing.get('/shares', any, async (c) => {
           <h2>Share links</h2>
           <p>Make one from the <a href="/events">events list</a>: tick events, then "Share selected". Each link is a read-only page with Add to Google Calendar buttons, a calendar file and a CSV.</p>
           {shares.length ? <div class="tablewrap"><table class="list">
-            <thead><tr><th>Title</th><th>Events</th><th>Made by</th><th>Views</th><th></th></tr></thead>
+            <thead><tr><th>Title</th><th>Events</th><th>Made by</th><th>Views</th><th><span class="sr">Actions</span></th></tr></thead>
             <tbody>{shares.map((s) => (
               <tr class={s.live ? '' : 'dim'}>
                 <td>{s.live ? <a href={`/s/${s.token}`} target="_blank" rel="noopener">{s.title}</a> : s.title}<br /><small class="muted">{s.created_at.slice(0, 10)}{s.revoked_at ? ' · revoked' : !s.live ? ' · expired' : s.expires_at ? ` · until ${s.expires_at.slice(0, 10)}` : ''}</small></td>
@@ -68,7 +69,7 @@ sharing.post('/shares/:id/revoke', any, async (c) => { await revokeShare(Number(
 // ---------- public ----------
 
 const Gone = () => (
-  <ShorePage title="Link not available"><main class="gate rise"><div class="kicker">DC TRANS GUIDE</div><h1>This link isn't available</h1><p style="font-size:18px">It may have expired or been switched off. Follow @dctransexpansive for this week's events.</p></main></ShorePage>
+  <ShorePage title="Link not available"><main class="gate rise" id="main"><div class="kicker">DC TRANS GUIDE</div><h1>This link isn't available</h1><p style="font-size:18px">It may have expired or been switched off. Follow @dctransexpansive for this week's events.</p></main></ShorePage>
 );
 
 sharing.get('/s/:token', async (c) => {
@@ -82,7 +83,7 @@ sharing.get('/s/:token', async (c) => {
   const days = [...new Set(s.items.map((i) => i.date))];
   return c.html(
     <ShorePage title={s.share.title} waves={false}>
-      <main class="sharepage">
+      <main class="sharepage" id="main">
         <div class="kicker">DC TRANS EXPANSIVE · DC TRANS GUIDE</div>
         <h1>{s.share.title}</h1>
         <div class="row">
@@ -97,7 +98,8 @@ sharing.get('/s/:token', async (c) => {
               <article class="sharecard">
                 <h3>{it.title}{it.subtitle && <><br /><small>{it.subtitle}</small></>}</h3>
                 <p><b>@ {timeLine(it, 'en')}</b> {iconString(it)}</p>
-                <p>📍 {locationLine(it, 'en')}{it.venue?.address ? ` · ${it.venue.address}` : ''}</p>
+                <p>📍 {it.venue?.website || it.venue?.instagram ? <a href={it.venue.website || it.venue.instagram} target="_blank" rel="noopener">{locationLine(it, 'en')}</a> : locationLine(it, 'en')}
+                  {it.venue?.address ? <> · {it.venue.address} · <a href={googleMapsLink(it.venue.name, it.venue.address)} target="_blank" rel="noopener">Directions ↗</a></> : ''}</p>
                 {costLine(it, 'en').text && <p>{costLine(it, 'en').text}</p>}
                 {detailLine(it, 'en') && <p>{detailLine(it, 'en')}</p>}
                 {hostLine(it, 'en') && <p>{hostLine(it, 'en')}</p>}

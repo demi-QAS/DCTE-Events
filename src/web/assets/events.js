@@ -13,14 +13,13 @@
   var STATUSES = ['Found', 'Approved', 'Posted', 'Skipped'];
   var editable = function (cell) { return cell.getRow().getData().kind !== 'recurring'; };
   var table = new Tabulator(el, {
-    layout: 'fitColumns', height: '70vh', placeholder: 'No events in this range.', selectableRows: true, selectableRowsRangeMode: 'click',
+    layout: 'fitColumns', height: '70vh', placeholder: 'No events in this range.', selectableRows: true,
     index: 'id', movableColumns: true,
     columns: [
       { formatter: 'rowSelection', titleFormatter: 'rowSelection', hozAlign: 'center', headerSort: false, width: 44, frozen: true },
       { title: 'Date', field: 'date', width: 112, editor: 'date', editable: editable, sorter: 'string', frozen: true },
       { title: 'Day', field: 'day', width: 60 },
       { title: 'Time', field: 'time', width: 150 },
-      { title: 'Start', field: 'start', width: 80, editor: 'input', editable: editable, visible: false },
       { title: 'Title', field: 'title', minWidth: 240, editor: 'input', editable: editable, formatter: function (cell) {
         var d = cell.getRow().getData();
         var a = document.createElement('a');
@@ -29,6 +28,7 @@
         a.addEventListener('click', function (e) { e.stopPropagation(); });
         return a;
       } },
+      { title: '💗', field: 'trans_centered', width: 60, hozAlign: 'center', formatter: 'tickCross', formatterParams: { crossElement: false }, editor: true, editable: editable, headerTooltip: 'Trans-centered' },
       { title: 'Access', field: 'icons', width: 90 },
       { title: 'Where', field: 'where', minWidth: 150 },
       { title: 'Hosted by', field: 'organizers', minWidth: 160, editor: 'input', editable: editable },
@@ -42,7 +42,7 @@
   function save(row, field, value) {
     var d = row.getData();
     if (d.kind === 'recurring') return;
-    var body = {}; body[field] = field === 'verified' ? (value ? 1 : 0) : value;
+    var body = {}; body[field] = field === 'verified' || field === 'trans_centered' ? (value ? 1 : 0) : value;
     G.api('/api/events/' + encodeURIComponent(d.id), body).then(function (r) {
       if (!r.ok) { G.toast(r.error || "That didn't save.", true); table.replaceData(); return; }
       row.update(r.row);
@@ -102,9 +102,10 @@
     cal = new FullCalendar.Calendar(document.getElementById('calendar'), {
       initialView: window.innerWidth < 700 ? 'listWeek' : 'dayGridMonth',
       headerToolbar: { left: 'prev,next today', center: 'title', right: 'dayGridMonth,timeGridWeek,listWeek' },
-      firstDay: 4, height: 'auto', dayMaxEvents: 5, nowIndicator: true,
+      firstDay: 4, height: 'auto', dayMaxEvents: 5, nowIndicator: true, buttonIcons: false, buttonText: { prev: '← Back', next: 'Next →', today: 'Today', month: 'Month', week: 'Week', list: 'List' },
       events: '/api/calendar',
       eventTimeFormat: { hour: 'numeric', minute: '2-digit', meridiem: 'short' },
+      dateClick: function (info) { location.href = '/events/new?quick=1&date=' + info.dateStr.slice(0, 10); },
     });
     cal.render();
   });

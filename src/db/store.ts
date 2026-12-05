@@ -18,8 +18,20 @@ export async function getDb(): Promise<Db> {
     throw e;
   }
   await d.exec(SCHEMA);
+  await migrate(d);
   db = d;
   return d;
+}
+
+/** Columns added after the first deploy. Adding a column never touches existing rows. */
+const ADDED: [table: string, column: string, ddl: string][] = [
+  ['venues', 'website', "website TEXT NOT NULL DEFAULT ''"],
+];
+async function migrate(d: Db) {
+  for (const [table, column, ddl] of ADDED) {
+    const cols = await d.all<{ name: string }>(`PRAGMA table_info(${table})`);
+    if (!cols.some((c) => c.name === column)) await d.exec(`ALTER TABLE ${table} ADD COLUMN ${ddl}`);
+  }
 }
 
 /** Tests only: start from an empty database. */

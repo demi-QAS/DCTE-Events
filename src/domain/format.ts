@@ -6,7 +6,7 @@ export type Lang = 'en' | 'es';
 
 export interface Venue {
   id: string; name: string; address: string; lat: number | null; lng: number | null; wheelchair: string; never_accessible: number; asl: number;
-  access_notes: string; access_source: string; access_checked: string; metro: string; instagram: string; notes: string; source: string;
+  access_notes: string; access_source: string; access_checked: string; metro: string; website: string; instagram: string; notes: string; source: string;
 }
 
 /** One thing that happens on one date: a one-off event or one occurrence of a recurring event. */

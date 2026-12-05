@@ -1721,7 +1721,7 @@
    "start": "22:00",
    "end": "",
    "time_note": "",
-   "venue_id": "revolt-check-if-chanced",
+   "venue_id": "revolt",
    "location_text": "",
    "organizers": "DMV Kiki Nights",
    "cost_line": "",
@@ -3110,7 +3110,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 220,
-   "last_used": "2026-08-13"
+   "last_used": "2026-08-13",
+   "website": ""
   },
   {
    "id": "sinners-and-saints",
@@ -3129,7 +3130,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 134,
-   "last_used": "2026-08-21"
+   "last_used": "2026-08-21",
+   "website": ""
   },
   {
    "id": "transmission",
@@ -3148,7 +3150,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 126,
-   "last_used": "2026-08-13"
+   "last_used": "2026-08-13",
+   "website": "https://linktr.ee/transmissiondc"
   },
   {
    "id": "rhizome",
@@ -3167,7 +3170,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 104,
-   "last_used": "2026-08-30"
+   "last_used": "2026-08-30",
+   "website": "https://www.rhizomedc.org/new-events"
   },
   {
    "id": "the-dc-lgbtq-community-center",
@@ -3186,7 +3190,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates) + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 59,
-   "last_used": "2026-07-21"
+   "last_used": "2026-07-21",
+   "website": "https://thedccenter.org/calendar/"
   },
   {
    "id": "trade",
@@ -3205,7 +3210,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 56,
-   "last_used": "2026-07-21"
+   "last_used": "2026-07-21",
+   "website": ""
   },
   {
    "id": "spark-social-house",
@@ -3224,7 +3230,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 48,
-   "last_used": "2026-07-22"
+   "last_used": "2026-07-22",
+   "website": ""
   },
   {
    "id": "moco-pride-center",
@@ -3243,7 +3250,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 38,
-   "last_used": "2026-08-30"
+   "last_used": "2026-08-30",
+   "website": "https://www.mocopridefamily.org/events"
   },
   {
    "id": "thurst-lounge",
@@ -3262,7 +3270,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 36,
-   "last_used": "2026-08-04"
+   "last_used": "2026-08-04",
+   "website": ""
   },
   {
    "id": "dandelion-collective",
@@ -3281,7 +3290,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 35,
-   "last_used": "2026-08-21"
+   "last_used": "2026-08-21",
+   "website": ""
   },
   {
    "id": "dc9",
@@ -3300,7 +3310,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 35,
-   "last_used": "2026-08-01"
+   "last_used": "2026-08-01",
+   "website": "https://dc9.club/events/"
   },
   {
    "id": "little-district-books",
@@ -3319,7 +3330,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 34,
-   "last_used": "2026-07-18"
+   "last_used": "2026-07-18",
+   "website": "https://littledistrictbooks.com/collections/events"
   },
   {
    "id": "dew-drop-inn",
@@ -3338,7 +3350,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 28,
-   "last_used": "2026-08-07"
+   "last_used": "2026-08-07",
+   "website": ""
   },
   {
    "id": "black-cat",
@@ -3357,7 +3370,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 26,
-   "last_used": "2026-07-11"
+   "last_used": "2026-07-11",
+   "website": "https://www.blackcatdc.com/schedule.html"
   },
   {
    "id": "mlk-library",
@@ -3376,7 +3390,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 23,
-   "last_used": "2026-08-20"
+   "last_used": "2026-08-20",
+   "website": ""
   },
   {
    "id": "mixxed-bar",
@@ -3395,7 +3410,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 20,
-   "last_used": "2026-06-26"
+   "last_used": "2026-06-26",
+   "website": ""
   },
   {
    "id": "north-hall-eastern-market",
@@ -3414,7 +3430,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 19,
-   "last_used": "2026-08-22"
+   "last_used": "2026-08-22",
+   "website": ""
   },
   {
    "id": "crush-dance-bar",
@@ -3433,7 +3450,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 16,
-   "last_used": "2026-07-30"
+   "last_used": "2026-07-30",
+   "website": ""
   },
   {
    "id": "songbyrd",
@@ -3452,7 +3470,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 16,
-   "last_used": "2026-06-21"
+   "last_used": "2026-06-21",
+   "website": "https://songbyrddc.com/events/"
   },
   {
    "id": "temperance-alley-garden",
@@ -3471,7 +3490,8 @@
    "source": "Stomping Grounds",
    "notes": "Volunteer-stewarded temporary garden in a vacant lot near U Street \u2014 outdoor classroom, shared backyard, community gathering. Run by the U Street Neighborhood Association. The Temperance Sanctuary extension is for quieting down + cultivating reciprocity. Cyanotype workshops, plant giveaways, Music in the Garden.",
    "uses": 15,
-   "last_used": "2026-06-25"
+   "last_used": "2026-06-25",
+   "website": ""
   },
   {
    "id": "bol-co-op",
@@ -3490,7 +3510,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 14,
-   "last_used": "2026-08-23"
+   "last_used": "2026-08-23",
+   "website": "https://withfriends.co/bol/events:category=all"
   },
   {
    "id": "uproar",
@@ -3509,7 +3530,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 14,
-   "last_used": "2026-07-06"
+   "last_used": "2026-07-06",
+   "website": ""
   },
   {
    "id": "wunder-garten",
@@ -3528,7 +3550,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 12,
-   "last_used": "2026-08-20"
+   "last_used": "2026-08-20",
+   "website": ""
   },
   {
    "id": "red-bear-brewing-co",
@@ -3547,7 +3570,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 9,
-   "last_used": "2026-06-18"
+   "last_used": "2026-06-18",
+   "website": ""
   },
   {
    "id": "arlington-central-library",
@@ -3566,7 +3590,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 8,
-   "last_used": "2026-08-23"
+   "last_used": "2026-08-23",
+   "website": ""
   },
   {
    "id": "crooked-run-fermentation",
@@ -3585,7 +3610,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 8,
-   "last_used": "2026-02-16"
+   "last_used": "2026-02-16",
+   "website": ""
   },
   {
    "id": "dance-loft-on-14",
@@ -3604,7 +3630,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 8,
-   "last_used": "2026-08-02"
+   "last_used": "2026-08-02",
+   "website": ""
   },
   {
    "id": "femme-fatale-dc",
@@ -3623,7 +3650,28 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 8,
-   "last_used": "2026-06-23"
+   "last_used": "2026-06-23",
+   "website": "https://www.femmefataledc.com/events"
+  },
+  {
+   "id": "revolt",
+   "name": "Revolt",
+   "address": "1359 U St NW, Washington, DC 20009",
+   "lat": 38.9173,
+   "lng": -77.0319,
+   "wheelchair": "Unknown",
+   "never_accessible": "No",
+   "asl": "",
+   "access_notes": "",
+   "access_source": "",
+   "access_checked": "",
+   "metro": "",
+   "instagram": "https://www.instagram.com/revoltdc/",
+   "source": "Stomping Grounds",
+   "notes": "New (Aug 2025) queer dance club at 14th & U. Caribbean nightlife, drag, lesbian parties.",
+   "uses": 8,
+   "last_used": "2026-05-25",
+   "website": ""
   },
   {
    "id": "green-lantern",
@@ -3642,7 +3690,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 7,
-   "last_used": "2026-07-06"
+   "last_used": "2026-07-06",
+   "website": ""
   },
   {
    "id": "her-diner",
@@ -3661,14 +3710,15 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 7,
-   "last_used": "2026-06-11"
+   "last_used": "2026-06-11",
+   "website": ""
   },
   {
    "id": "jr-s-bar",
    "name": "JR's Bar",
-   "address": "",
-   "lat": null,
-   "lng": null,
+   "address": "1519 17th St NW, Washington, DC",
+   "lat": 38.9105,
+   "lng": -77.0395,
    "wheelchair": "No",
    "never_accessible": "No",
    "asl": "",
@@ -3676,30 +3726,12 @@
    "access_source": "Non-wheelchair user",
    "access_checked": "",
    "metro": "",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/jrsbardc/",
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 7,
-   "last_used": "2026-07-11"
-  },
-  {
-   "id": "revolt",
-   "name": "Revolt",
-   "address": "1359 U St NW, Washington, DC 20009",
-   "lat": 38.9173,
-   "lng": -77.0319,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "https://www.instagram.com/revoltdc/",
-   "source": "Stomping Grounds",
-   "notes": "New (Aug 2025) queer dance club at 14th & U. Caribbean nightlife, drag, lesbian parties.",
-   "uses": 7,
-   "last_used": "2026-05-25"
+   "last_used": "2026-07-11",
+   "website": ""
   },
   {
    "id": "1707-7th-st-nw",
@@ -3718,7 +3750,8 @@
    "source": "Stomping Grounds",
    "notes": "Shaw neighborhood \u2014 Free DC phonebanks meet here.",
    "uses": 6,
-   "last_used": "2026-06-03"
+   "last_used": "2026-06-03",
+   "website": ""
   },
   {
    "id": "alethia-tanner-park",
@@ -3737,7 +3770,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 6,
-   "last_used": "2026-08-01"
+   "last_used": "2026-08-01",
+   "website": ""
   },
   {
    "id": "zebbie-s-garden",
@@ -3756,7 +3790,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 6,
-   "last_used": "2026-06-21"
+   "last_used": "2026-06-21",
+   "website": ""
   },
   {
    "id": "festival-center",
@@ -3775,14 +3810,15 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 5,
-   "last_used": "2026-07-21"
+   "last_used": "2026-07-21",
+   "website": ""
   },
   {
    "id": "malcolm-x-park",
    "name": "Malcolm X Park",
-   "address": "",
-   "lat": null,
-   "lng": null,
+   "address": "16th St NW between W & Euclid",
+   "lat": 38.9214,
+   "lng": -77.0354,
    "wheelchair": "Unknown",
    "never_accessible": "No",
    "asl": "",
@@ -3794,7 +3830,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 5,
-   "last_used": "2026-03-08"
+   "last_used": "2026-03-08",
+   "website": ""
   },
   {
    "id": "metrobar",
@@ -3813,7 +3850,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 5,
-   "last_used": "2026-03-28"
+   "last_used": "2026-03-28",
+   "website": ""
   },
   {
    "id": "roosevelt-high-school",
@@ -3832,7 +3870,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 5,
-   "last_used": "2026-05-29"
+   "last_used": "2026-05-29",
+   "website": ""
   },
   {
    "id": "18th-st-lounge",
@@ -3851,7 +3890,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-05-20"
+   "last_used": "2026-05-20",
+   "website": ""
   },
   {
    "id": "atlas-brew-works-bridge-district",
@@ -3870,7 +3910,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-06-08"
+   "last_used": "2026-06-08",
+   "website": ""
   },
   {
    "id": "doubles",
@@ -3889,7 +3930,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-07-25"
+   "last_used": "2026-07-25",
+   "website": ""
   },
   {
    "id": "fantom-comics",
@@ -3908,7 +3950,8 @@
    "source": "Stomping Grounds",
    "notes": "Queer-friendly indie comics shop. Hosts figure drawing sessions, queer book clubs, and game nights.",
    "uses": 4,
-   "last_used": "2026-07-27"
+   "last_used": "2026-07-27",
+   "website": ""
   },
   {
    "id": "gigi-s-coffee-roasters",
@@ -3927,7 +3970,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-07-18"
+   "last_used": "2026-07-18",
+   "website": ""
   },
   {
    "id": "kiki",
@@ -3946,7 +3990,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-07-18"
+   "last_used": "2026-07-18",
+   "website": ""
   },
   {
    "id": "mcmillan-park",
@@ -3965,7 +4010,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-07-19"
+   "last_used": "2026-07-19",
+   "website": ""
   },
   {
    "id": "merry-pin",
@@ -3984,7 +4030,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-08-15"
+   "last_used": "2026-08-15",
+   "website": "https://www.merrypindc.com/events"
   },
   {
    "id": "montgomery-college-takoma-park",
@@ -4003,14 +4050,15 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-01-10"
+   "last_used": "2026-01-10",
+   "website": ""
   },
   {
    "id": "showtime-lounge",
    "name": "Showtime Lounge",
-   "address": "",
-   "lat": null,
-   "lng": null,
+   "address": "113 Rhode Island Ave NW (Bloomingdale)",
+   "lat": 38.9168,
+   "lng": -77.0123,
    "wheelchair": "Unknown",
    "never_accessible": "No",
    "asl": "",
@@ -4018,16 +4066,17 @@
    "access_source": "",
    "access_checked": "",
    "metro": "",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/showtimedc/",
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 4,
-   "last_used": "2026-02-20"
+   "last_used": "2026-02-20",
+   "website": ""
   },
   {
    "id": "618-h-st-nw",
    "name": "618 H St NW",
-   "address": "",
+   "address": "618 H St NW",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -4041,7 +4090,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2025-09-14"
+   "last_used": "2025-09-14",
+   "website": ""
   },
   {
    "id": "9-30-club",
@@ -4060,7 +4110,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-05-28"
+   "last_used": "2026-05-28",
+   "website": ""
   },
   {
    "id": "all-souls-church-unitarian",
@@ -4079,7 +4130,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-04-19"
+   "last_used": "2026-04-19",
+   "website": ""
   },
   {
    "id": "black-workers-and-wellness-center",
@@ -4098,7 +4150,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-07-26"
+   "last_used": "2026-07-26",
+   "website": ""
   },
   {
    "id": "bunker",
@@ -4117,7 +4170,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-02-27"
+   "last_used": "2026-02-27",
+   "website": ""
   },
   {
    "id": "carter-barron-soccer-fields",
@@ -4136,7 +4190,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2025-08-14"
+   "last_used": "2025-08-14",
+   "website": ""
   },
   {
    "id": "church-of-the-epiphany",
@@ -4155,7 +4210,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-03-28"
+   "last_used": "2026-03-28",
+   "website": ""
   },
   {
    "id": "city-state-public-house",
@@ -4174,7 +4230,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-05-13"
+   "last_used": "2026-05-13",
+   "website": ""
   },
   {
    "id": "cleveland-park-library",
@@ -4193,7 +4250,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-07-06"
+   "last_used": "2026-07-06",
+   "website": ""
   },
   {
    "id": "columbia-heights-civic-plaza",
@@ -4212,7 +4270,8 @@
    "source": "Stomping Grounds",
    "notes": "Food Sovereignty for All distribution Sundays",
    "uses": 3,
-   "last_used": "2026-04-19"
+   "last_used": "2026-04-19",
+   "website": ""
   },
   {
    "id": "dupont-circle-fountain",
@@ -4231,7 +4290,8 @@
    "source": "Stomping Grounds",
    "notes": "DC Pynk Run Club gathering point. The heart of the gayborhood.",
    "uses": 3,
-   "last_used": "2026-06-21"
+   "last_used": "2026-06-21",
+   "website": ""
   },
   {
    "id": "fort-totten-metro",
@@ -4250,26 +4310,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-02-26"
-  },
-  {
-   "id": "fort-totten-metro-to-union-market",
-   "name": "Fort Totten Metro to Union Market",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 3,
-   "last_used": "2026-08-20"
+   "last_used": "2026-02-26",
+   "website": ""
   },
   {
    "id": "hook-hall",
@@ -4288,7 +4330,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-06-20"
+   "last_used": "2026-06-20",
+   "website": ""
   },
   {
    "id": "lederer-community-garden",
@@ -4307,7 +4350,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-06-03"
+   "last_used": "2026-06-03",
+   "website": ""
   },
   {
    "id": "lost-city-books",
@@ -4326,7 +4370,8 @@
    "source": "Stomping Grounds",
    "notes": "Beloved Adams Morgan indie bookstore. Hosts Queer Romance Book Club.",
    "uses": 3,
-   "last_used": "2026-03-20"
+   "last_used": "2026-03-20",
+   "website": ""
   },
   {
    "id": "montgomery-college-silver-spring",
@@ -4345,7 +4390,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-06-13"
+   "last_used": "2026-06-13",
+   "website": ""
   },
   {
    "id": "the-fridge",
@@ -4364,7 +4410,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-07-17"
+   "last_used": "2026-07-17",
+   "website": ""
   },
   {
    "id": "veterans-plaza",
@@ -4383,7 +4430,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-06-28"
+   "last_used": "2026-06-28",
+   "website": ""
   },
   {
    "id": "westin-downtown",
@@ -4402,26 +4450,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 3,
-   "last_used": "2026-05-23"
-  },
-  {
-   "id": "618-0",
-   "name": "618.0",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 2,
-   "last_used": "2025-08-02"
+   "last_used": "2026-05-23",
+   "website": ""
   },
   {
    "id": "baldwin-house",
@@ -4440,7 +4470,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-07-18"
+   "last_used": "2026-07-18",
+   "website": ""
   },
   {
    "id": "bethesda-chevy-chase-regional-services-c",
@@ -4459,7 +4490,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2025-10-18"
+   "last_used": "2025-10-18",
+   "website": ""
   },
   {
    "id": "brigadier-general-charles-mcgee-library-",
@@ -4478,7 +4510,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2025-08-16"
+   "last_used": "2025-08-16",
+   "website": ""
   },
   {
    "id": "city-state-brewery",
@@ -4497,7 +4530,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-06-20"
+   "last_used": "2026-06-20",
+   "website": ""
   },
   {
    "id": "clearsky-meadery",
@@ -4516,7 +4550,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-05-08"
+   "last_used": "2026-05-08",
+   "website": ""
   },
   {
    "id": "club-timehri",
@@ -4535,7 +4570,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-04-25"
+   "last_used": "2026-04-25",
+   "website": ""
   },
   {
    "id": "comet-ping-pong",
@@ -4554,7 +4590,8 @@
    "source": "Stomping Grounds",
    "notes": "Iconic queer-friendly pizza joint up Connecticut Ave. Live music venue + ping pong. Take the Red Line two stops north \u2014 you earned it.",
    "uses": 2,
-   "last_used": "2026-06-27"
+   "last_used": "2026-06-27",
+   "website": ""
   },
   {
    "id": "dc-bouldering-project",
@@ -4573,7 +4610,8 @@
    "source": "Stomping Grounds",
    "notes": "DC Dyke Climb 4th Sunday",
    "uses": 2,
-   "last_used": "2025-10-12"
+   "last_used": "2025-10-12",
+   "website": ""
   },
   {
    "id": "dc-liberation-center",
@@ -4592,7 +4630,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-05-17"
+   "last_used": "2026-05-17",
+   "website": ""
   },
   {
    "id": "glen-echo-park",
@@ -4611,7 +4650,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-08-01"
+   "last_used": "2026-08-01",
+   "website": ""
   },
   {
    "id": "hart-senate-office-building",
@@ -4630,7 +4670,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-03-13"
+   "last_used": "2026-03-13",
+   "website": ""
   },
   {
    "id": "mita-cafe",
@@ -4649,7 +4690,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-02-01"
+   "last_used": "2026-02-01",
+   "website": ""
   },
   {
    "id": "montgomery-college-dance-studio-silver-s",
@@ -4668,7 +4710,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-04-25"
+   "last_used": "2026-04-25",
+   "website": ""
   },
   {
    "id": "politics-and-prose-connecticut-ave",
@@ -4687,7 +4730,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-06-16"
+   "last_used": "2026-06-16",
+   "website": ""
   },
   {
    "id": "pubkey",
@@ -4706,7 +4750,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-03-14"
+   "last_used": "2026-03-14",
+   "website": ""
   },
   {
    "id": "red-derby",
@@ -4725,7 +4770,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-03-10"
+   "last_used": "2026-03-10",
+   "website": ""
   },
   {
    "id": "rhode-island-ave-and-1st-st-nw",
@@ -4744,7 +4790,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-05-28"
+   "last_used": "2026-05-28",
+   "website": ""
   },
   {
    "id": "rock-creek-park-picnic-grove-13",
@@ -4763,7 +4810,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-06-21"
+   "last_used": "2026-06-21",
+   "website": ""
   },
   {
    "id": "shakers",
@@ -4782,7 +4830,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2025-11-02"
+   "last_used": "2025-11-02",
+   "website": ""
   },
   {
    "id": "shaw-library",
@@ -4801,7 +4850,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-02-07"
+   "last_used": "2026-02-07",
+   "website": ""
   },
   {
    "id": "snappy-s-small-bar",
@@ -4820,7 +4870,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-07-22"
+   "last_used": "2026-07-22",
+   "website": ""
   },
   {
    "id": "sojourner-truth-montessori-public-charte",
@@ -4839,7 +4890,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-02-28"
+   "last_used": "2026-02-28",
+   "website": ""
   },
   {
    "id": "sportrock-alexandria",
@@ -4858,7 +4910,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2025-10-15"
+   "last_used": "2025-10-15",
+   "website": ""
   },
   {
    "id": "suns-cinema",
@@ -4877,7 +4930,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-01-13"
+   "last_used": "2026-01-13",
+   "website": ""
   },
   {
    "id": "the-potter-s-house",
@@ -4896,7 +4950,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-01-11"
+   "last_used": "2026-01-11",
+   "website": ""
   },
   {
    "id": "throw-social",
@@ -4915,7 +4970,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-06-13"
+   "last_used": "2026-06-13",
+   "website": ""
   },
   {
    "id": "white-house",
@@ -4934,31 +4990,13 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 2,
-   "last_used": "2026-03-14"
-  },
-  {
-   "id": "wilson-building",
-   "name": "Wilson Building",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 2,
-   "last_used": "2026-03-31"
+   "last_used": "2026-03-14",
+   "website": ""
   },
   {
    "id": "1300-i-st-nw",
    "name": "1300 I St NW",
-   "address": "",
+   "address": "1300 I St NW",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -4972,7 +5010,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-09"
+   "last_used": "2026-02-09",
+   "website": ""
   },
   {
    "id": "14th-st-and-constitution-ave-nw",
@@ -4991,12 +5030,13 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-07"
+   "last_used": "2026-06-07",
+   "website": ""
   },
   {
    "id": "1624-u-st-nw",
    "name": "1624 U St NW",
-   "address": "",
+   "address": "1624 U St NW",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -5010,12 +5050,13 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-13"
+   "last_used": "2025-09-13",
+   "website": ""
   },
   {
    "id": "1701-q-st-nw",
    "name": "1701 Q St NW",
-   "address": "",
+   "address": "1701 Q St NW",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -5028,13 +5069,14 @@
    "instagram": "",
    "source": "From DCTE's event lists",
    "notes": "",
+   "website": "",
    "uses": 1,
    "last_used": ""
   },
   {
    "id": "1800-perry-st-ne",
    "name": "1800 Perry St NE",
-   "address": "",
+   "address": "1800 Perry St NE",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -5048,7 +5090,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-24"
+   "last_used": "2026-05-24",
+   "website": ""
   },
   {
    "id": "3100-14th-st-nw",
@@ -5067,12 +5110,13 @@
    "source": "Stomping Grounds",
    "notes": "Columbia Heights vigil & gathering spot.",
    "uses": 1,
-   "last_used": "2026-05-25"
+   "last_used": "2026-05-25",
+   "website": ""
   },
   {
    "id": "3763-83rd-st-1b-jackson-heights-ny-11372",
    "name": "3763 83rd St #1B, Jackson Heights, NY 11372",
-   "address": "",
+   "address": "3763 83rd St #1B, Jackson Heights, NY 11372",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -5086,7 +5130,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-07-19"
+   "last_used": "2025-07-19",
+   "website": ""
   },
   {
    "id": "37th-and-reservoir",
@@ -5105,12 +5150,13 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-15"
+   "last_used": "2026-02-15",
+   "website": ""
   },
   {
    "id": "52-o-street-nw",
    "name": "52 O Street NW",
-   "address": "",
+   "address": "52 O Street NW",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -5124,12 +5170,13 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-08-02"
+   "last_used": "2026-08-02",
+   "website": ""
   },
   {
    "id": "899-north-capitol-st-ne",
    "name": "899 North Capitol St NE",
-   "address": "",
+   "address": "899 North Capitol St NE",
    "lat": null,
    "lng": null,
    "wheelchair": "Unknown",
@@ -5143,45 +5190,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-12"
-  },
-  {
-   "id": "aleitha-tanner-park-to-as-you-are",
-   "name": "Aleitha Tanner Park to As You Are",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2025-12-13"
-  },
-  {
-   "id": "all-souls-church",
-   "name": "All Souls Church",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-03-09"
+   "last_used": "2025-11-12",
+   "website": ""
   },
   {
    "id": "angelika-film-center-mosaic",
@@ -5200,26 +5210,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-27"
-  },
-  {
-   "id": "annie-s-paramount",
-   "name": "Annie's Paramount",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-03-15"
+   "last_used": "2026-03-27",
+   "website": ""
   },
   {
    "id": "annie-s-paramount-steakhouse",
@@ -5238,26 +5230,8 @@
    "source": "DCTE Venue access + Stomping Grounds (coordinates)",
    "notes": "",
    "uses": 1,
-   "last_used": ""
-  },
-  {
-   "id": "arepa-zone-and-green-lantern",
-   "name": "Arepa Zone & Green Lantern",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2025-11-17"
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "art-of-noize",
@@ -5276,7 +5250,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-04"
+   "last_used": "2025-10-04",
+   "website": ""
   },
   {
    "id": "aslin-beer-company",
@@ -5295,7 +5270,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-08-03"
+   "last_used": "2026-08-03",
+   "website": ""
   },
   {
    "id": "astro-beer-hall-shirlington",
@@ -5314,7 +5290,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-03"
+   "last_used": "2025-12-03",
+   "website": ""
   },
   {
    "id": "atlas-brew-works",
@@ -5333,7 +5310,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-05"
+   "last_used": "2026-07-05",
+   "website": ""
   },
   {
    "id": "atlas-salon",
@@ -5352,7 +5330,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-12"
+   "last_used": "2026-07-12",
+   "website": ""
   },
   {
    "id": "audi-field",
@@ -5371,26 +5350,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-08-08"
-  },
-  {
-   "id": "baltimore",
-   "name": "Baltimore",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-07-25"
+   "last_used": "2026-08-08",
+   "website": ""
   },
   {
    "id": "bar-betsie",
@@ -5409,7 +5370,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-14"
+   "last_used": "2026-06-14",
+   "website": ""
   },
   {
    "id": "barrel-house-cafe-and-bar",
@@ -5428,7 +5390,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-07-28"
+   "last_used": "2025-07-28",
+   "website": ""
   },
   {
    "id": "bawadi-mediterranean-grill",
@@ -5447,7 +5410,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-22"
+   "last_used": "2025-11-22",
+   "website": ""
   },
   {
    "id": "bawadi-restaurant",
@@ -5466,7 +5430,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-28"
+   "last_used": "2026-02-28",
+   "website": ""
   },
   {
    "id": "bethesda-united-church-of-christ",
@@ -5485,26 +5450,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-27"
-  },
-  {
-   "id": "black-cat-and-transmission",
-   "name": "Black Cat & Transmission",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-04-24"
+   "last_used": "2026-07-27",
+   "website": ""
   },
   {
    "id": "bladensburg-waterfront-park",
@@ -5523,7 +5470,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-07-26"
+   "last_used": "2025-07-26",
+   "website": ""
   },
   {
    "id": "blunt-sluts",
@@ -5542,7 +5490,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-15"
+   "last_used": "2026-01-15",
+   "website": ""
   },
   {
    "id": "brentwood-art-exchange",
@@ -5561,7 +5510,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-20"
+   "last_used": "2026-06-20",
+   "website": ""
   },
   {
    "id": "brentwood-hamilton-soccer-field",
@@ -5580,7 +5530,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-09"
+   "last_used": "2025-11-09",
+   "website": ""
   },
   {
    "id": "bundy-s-secret-garden",
@@ -5599,7 +5550,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-16"
+   "last_used": "2026-04-16",
+   "website": ""
   },
   {
    "id": "busboys-and-poets-mlk-jr-ave",
@@ -5618,7 +5570,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-13"
+   "last_used": "2025-12-13",
+   "website": ""
   },
   {
    "id": "busboys-and-poets-u-st",
@@ -5637,7 +5590,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-18"
+   "last_used": "2026-04-18",
+   "website": ""
   },
   {
    "id": "cah-eye-st-gallery",
@@ -5656,7 +5610,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-08-01"
+   "last_used": "2025-08-01",
+   "website": ""
   },
   {
    "id": "campbell-ame-church",
@@ -5675,7 +5630,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-15"
+   "last_used": "2026-07-15",
+   "website": ""
   },
   {
    "id": "capitol-hill-united-methodist-church",
@@ -5694,7 +5650,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-25"
+   "last_used": "2026-07-25",
+   "website": ""
   },
   {
    "id": "cardozo-high-school",
@@ -5713,7 +5670,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-12"
+   "last_used": "2025-10-12",
+   "website": ""
   },
   {
    "id": "chateau-inc",
@@ -5732,7 +5690,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-14"
+   "last_used": "2025-09-14",
+   "website": ""
   },
   {
    "id": "circle-yoga",
@@ -5751,7 +5710,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-02"
+   "last_used": "2025-11-02",
+   "website": ""
   },
   {
    "id": "club-heaven",
@@ -5770,7 +5730,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-28"
+   "last_used": "2026-03-28",
+   "website": ""
   },
   {
    "id": "club-icon",
@@ -5789,7 +5750,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-22"
+   "last_used": "2026-06-22",
+   "website": ""
   },
   {
    "id": "club-noa-noa",
@@ -5808,7 +5770,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-07"
+   "last_used": "2025-11-07",
+   "website": ""
   },
   {
    "id": "columbia-heights-target",
@@ -5827,7 +5790,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-29"
+   "last_used": "2025-11-29",
+   "website": ""
   },
   {
    "id": "creative-grounds-dc",
@@ -5846,7 +5810,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-04"
+   "last_used": "2025-10-04",
+   "website": ""
   },
   {
    "id": "creative-suitland-arts-center",
@@ -5865,7 +5830,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-30"
+   "last_used": "2026-05-30",
+   "website": ""
   },
   {
    "id": "dar-al-hurriya",
@@ -5884,7 +5850,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-19"
+   "last_used": "2026-04-19",
+   "website": ""
   },
   {
    "id": "dc",
@@ -5903,26 +5870,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-08-09"
-  },
-  {
-   "id": "dc-brau",
-   "name": "DC Brau",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2025-12-20"
+   "last_used": "2026-08-09",
+   "website": ""
   },
   {
    "id": "dc-brau-brewery",
@@ -5941,7 +5890,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-25"
+   "last_used": "2025-10-25",
+   "website": ""
   },
   {
    "id": "decades-dc",
@@ -5960,7 +5910,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-13"
+   "last_used": "2026-06-13",
+   "website": ""
   },
   {
    "id": "dionne-s-sycamore-and-oak",
@@ -5979,7 +5930,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-13"
+   "last_used": "2026-02-13",
+   "website": ""
   },
   {
    "id": "district-clay-center",
@@ -5998,7 +5950,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-12"
+   "last_used": "2025-12-12",
+   "website": ""
   },
   {
    "id": "district-fringe",
@@ -6017,7 +5970,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-23"
+   "last_used": "2026-07-23",
+   "website": ""
   },
   {
    "id": "dock-5-union-market",
@@ -6036,7 +5990,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-25"
+   "last_used": "2026-06-25",
+   "website": ""
   },
   {
    "id": "dog-daze",
@@ -6055,26 +6010,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-18"
-  },
-  {
-   "id": "doubles-patio",
-   "name": "Doubles Patio",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2025-11-22"
+   "last_used": "2026-04-18",
+   "website": ""
   },
   {
    "id": "dreams-and-visions",
@@ -6093,7 +6030,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-26"
+   "last_used": "2026-07-26",
+   "website": ""
   },
   {
    "id": "dupont-circle",
@@ -6112,7 +6050,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-05"
+   "last_used": "2026-06-05",
+   "website": ""
   },
   {
    "id": "edgewood-rec-center",
@@ -6131,7 +6070,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-21"
+   "last_used": "2025-12-21",
+   "website": ""
   },
   {
    "id": "el-secreto-de-rosita",
@@ -6150,7 +6090,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-08"
+   "last_used": "2025-11-08",
+   "website": ""
   },
   {
    "id": "electric-cool-aid",
@@ -6169,7 +6110,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-07"
+   "last_used": "2025-10-07",
+   "website": ""
   },
   {
    "id": "firth-sterling-ave-and-sumner-rd-se",
@@ -6188,7 +6130,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-19"
+   "last_used": "2026-01-19",
+   "website": ""
   },
   {
    "id": "focus-social-club",
@@ -6207,7 +6150,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-27"
+   "last_used": "2026-06-27",
+   "website": ""
   },
   {
    "id": "fort-dupont-park",
@@ -6226,7 +6170,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-28"
+   "last_used": "2026-06-28",
+   "website": ""
   },
   {
    "id": "frederick-douglass-bridge",
@@ -6245,7 +6190,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-28"
+   "last_used": "2026-03-28",
+   "website": ""
   },
   {
    "id": "friends-of-dorothy-cafe",
@@ -6260,11 +6206,12 @@
    "access_source": "",
    "access_checked": "",
    "metro": "",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/friendsofdorothycafe/",
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-14"
+   "last_used": "2026-05-14",
+   "website": ""
   },
   {
    "id": "galactic-panther",
@@ -6283,7 +6230,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-31"
+   "last_used": "2025-10-31",
+   "website": ""
   },
   {
    "id": "gameon",
@@ -6302,7 +6250,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-25"
+   "last_used": "2026-07-25",
+   "website": ""
   },
   {
    "id": "georgetown-neighborhood-library",
@@ -6321,7 +6270,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-30"
+   "last_used": "2026-05-30",
+   "website": ""
   },
   {
    "id": "glencarlyn-park-picnic-shelter-2",
@@ -6340,7 +6290,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-23"
+   "last_used": "2026-05-23",
+   "website": ""
   },
   {
    "id": "golden-hour-collective",
@@ -6359,7 +6310,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-18"
+   "last_used": "2026-06-18",
+   "website": ""
   },
   {
    "id": "gravelly-point-park",
@@ -6378,7 +6330,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-21"
+   "last_used": "2026-06-21",
+   "website": ""
   },
   {
    "id": "green-zone",
@@ -6397,7 +6350,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-03"
+   "last_used": "2025-09-03",
+   "website": ""
   },
   {
    "id": "greenbelt-park-loop-b",
@@ -6416,7 +6370,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-09"
+   "last_used": "2025-11-09",
+   "website": ""
   },
   {
    "id": "greenbelt-recreation-community-center",
@@ -6434,6 +6389,7 @@
    "instagram": "",
    "source": "From DCTE's event lists",
    "notes": "",
+   "website": "",
    "uses": 1,
    "last_used": ""
   },
@@ -6454,7 +6410,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-25"
+   "last_used": "2026-07-25",
+   "website": ""
   },
   {
    "id": "hawa-fairfax-community-center",
@@ -6473,7 +6430,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-06"
+   "last_used": "2026-03-06",
+   "website": ""
   },
   {
    "id": "haydee-s-restaurant",
@@ -6492,7 +6450,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-23"
+   "last_used": "2026-02-23",
+   "website": ""
   },
   {
    "id": "herring-run-park-baltimore",
@@ -6511,7 +6470,8 @@
    "source": "Stomping Grounds",
    "notes": "Northeast Baltimore park along the Herring Run creek, ~3800 Belair Rd. Hosts Bmore Zinefest annually \u2014 free to vend, free to attend. Friends of Herring Run keep the trails and the community programming. Worth the BoltBus trip from DC.",
    "uses": 1,
-   "last_used": "2026-05-30"
+   "last_used": "2026-05-30",
+   "website": ""
   },
   {
    "id": "highstyle-jiu-jitsu",
@@ -6530,7 +6490,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-08"
+   "last_used": "2025-11-08",
+   "website": ""
   },
   {
    "id": "hillcrest-children-and-family-center",
@@ -6549,7 +6510,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-10"
+   "last_used": "2025-12-10",
+   "website": ""
   },
   {
    "id": "howard-theatre",
@@ -6568,7 +6530,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-19"
+   "last_used": "2026-06-19",
+   "website": ""
   },
   {
    "id": "icon-dc",
@@ -6587,7 +6550,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-18"
+   "last_used": "2026-07-18",
+   "website": ""
   },
   {
    "id": "jackie-lee-s",
@@ -6606,7 +6570,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-16"
+   "last_used": "2025-11-16",
+   "website": ""
   },
   {
    "id": "jimmy-valentine-s",
@@ -6625,7 +6590,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-28"
+   "last_used": "2026-03-28",
+   "website": ""
   },
   {
    "id": "john-a-wilson-building",
@@ -6644,7 +6610,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-04"
+   "last_used": "2025-12-04",
+   "website": ""
   },
   {
    "id": "john-pershing-park",
@@ -6663,7 +6630,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-20"
+   "last_used": "2026-01-20",
+   "website": ""
   },
   {
    "id": "johnny-pistolas",
@@ -6682,26 +6650,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-28"
-  },
-  {
-   "id": "jr-s-bar-and-grill",
-   "name": "JR's Bar and Grill",
-   "address": "1519 17th St NW, Washington, DC",
-   "lat": 38.9105,
-   "lng": -77.0395,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "https://www.instagram.com/jrsbardc/",
-   "source": "Stomping Grounds",
-   "notes": "Iconic 17th St gay bar since 1986 \u2014 Banshees drag show",
-   "uses": 1,
-   "last_used": "2026-06-13"
+   "last_used": "2026-05-28",
+   "website": ""
   },
   {
    "id": "kabu",
@@ -6720,7 +6670,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-07"
+   "last_used": "2026-03-07",
+   "website": ""
   },
   {
    "id": "kalorama-park",
@@ -6739,7 +6690,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-09"
+   "last_used": "2026-06-09",
+   "website": ""
   },
   {
    "id": "kennedy-center",
@@ -6758,7 +6710,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-05"
+   "last_used": "2025-12-05",
+   "website": ""
   },
   {
    "id": "kogod-courtyard-smithsonian-american-art",
@@ -6777,7 +6730,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-17"
+   "last_used": "2026-04-17",
+   "website": ""
   },
   {
    "id": "kraken-kourts-and-skates",
@@ -6796,7 +6750,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-05"
+   "last_used": "2026-06-05",
+   "website": ""
   },
   {
    "id": "la-fabrica",
@@ -6815,7 +6770,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-03"
+   "last_used": "2026-04-03",
+   "website": ""
   },
   {
    "id": "lacey-woods-park",
@@ -6834,7 +6790,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-18"
+   "last_used": "2026-07-18",
+   "website": ""
   },
   {
    "id": "lamont-plaza",
@@ -6853,7 +6810,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-08"
+   "last_used": "2026-05-08",
+   "website": ""
   },
   {
    "id": "land-of-a-thousand-hills-coffee",
@@ -6872,7 +6830,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-22"
+   "last_used": "2026-02-22",
+   "website": ""
   },
   {
    "id": "living-room",
@@ -6891,7 +6850,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-21"
+   "last_used": "2026-04-21",
+   "website": ""
   },
   {
    "id": "lockwood-conservatory",
@@ -6910,7 +6870,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-28"
+   "last_used": "2026-02-28",
+   "website": ""
   },
   {
    "id": "logan-circle",
@@ -6929,7 +6890,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-04"
+   "last_used": "2026-04-04",
+   "website": ""
   },
   {
    "id": "lost-generation-brewing",
@@ -6948,7 +6910,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-20"
+   "last_used": "2026-01-20",
+   "website": ""
   },
   {
    "id": "lulu-s-juice-and-cafe",
@@ -6967,7 +6930,8 @@
    "source": "Stomping Grounds",
    "notes": "Proudly Palestinian cafe near Farragut West/North.",
    "uses": 1,
-   "last_used": "2026-05-26"
+   "last_used": "2026-05-26",
+   "website": ""
   },
   {
    "id": "lutheran-church-of-the-reformation",
@@ -6986,7 +6950,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-21"
+   "last_used": "2026-07-21",
+   "website": ""
   },
   {
    "id": "lux-dc",
@@ -7001,30 +6966,12 @@
    "access_source": "",
    "access_checked": "",
    "metro": "",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/flux_dc/",
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-30"
-  },
-  {
-   "id": "malcolm-x",
-   "name": "Malcolm X",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2025-09-07"
+   "last_used": "2025-10-30",
+   "website": ""
   },
   {
    "id": "margaret-schweinhaut-senior-center",
@@ -7043,7 +6990,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-11"
+   "last_used": "2026-07-11",
+   "website": ""
   },
   {
    "id": "markoff-s-haunted-forest",
@@ -7062,7 +7010,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-11"
+   "last_used": "2025-10-11",
+   "website": ""
   },
   {
    "id": "marx-cafe",
@@ -7081,7 +7030,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-08"
+   "last_used": "2026-03-08",
+   "website": ""
   },
   {
    "id": "maryland-meadworks",
@@ -7100,7 +7050,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-22"
+   "last_used": "2025-11-22",
+   "website": ""
   },
   {
    "id": "mason-exhibitions",
@@ -7119,7 +7070,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-08"
+   "last_used": "2026-03-08",
+   "website": ""
   },
   {
    "id": "mason-neck-state-park",
@@ -7138,7 +7090,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-12"
+   "last_used": "2026-07-12",
+   "website": ""
   },
   {
    "id": "material-things-studio",
@@ -7157,7 +7110,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-06"
+   "last_used": "2025-12-06",
+   "website": ""
   },
   {
    "id": "matthew-s-memorial-baptist-church",
@@ -7176,7 +7130,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-14"
+   "last_used": "2026-03-14",
+   "website": ""
   },
   {
    "id": "mattie-s-peace-room-main-street-connect",
@@ -7194,6 +7149,7 @@
    "instagram": "",
    "source": "From DCTE's event lists",
    "notes": "",
+   "website": "",
    "uses": 1,
    "last_used": ""
   },
@@ -7214,26 +7170,8 @@
    "source": "Stomping Grounds",
    "notes": "Food Not Bombs free vegan meal Saturdays",
    "uses": 1,
-   "last_used": ""
-  },
-  {
-   "id": "mcpherson-square-to-hains-point",
-   "name": "McPherson Square to Hains Point",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-01-10"
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "medstar-washington-hospital-center",
@@ -7252,26 +7190,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-22"
-  },
-  {
-   "id": "meridian-hill-malcolm-x-park",
-   "name": "Meridian Hill / Malcolm X Park",
-   "address": "16th St NW between W & Euclid",
-   "lat": 38.9214,
-   "lng": -77.0354,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "Stomping Grounds",
-   "notes": "1983 Gay & Lesbian Pride parade origin. Sunday drum circle. Dyke March staging.",
-   "uses": 1,
-   "last_used": "2026-05-30"
+   "last_used": "2026-07-22",
+   "website": ""
   },
   {
    "id": "middle-east-books-and-more",
@@ -7290,7 +7210,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-16"
+   "last_used": "2026-04-16",
+   "website": ""
   },
   {
    "id": "mixt-food-hall",
@@ -7309,7 +7230,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-21"
+   "last_used": "2026-03-21",
+   "website": ""
   },
   {
    "id": "mixxed-dc",
@@ -7328,7 +7250,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-31"
+   "last_used": "2026-01-31",
+   "website": ""
   },
   {
    "id": "moco-pride-center-library",
@@ -7346,6 +7269,7 @@
    "instagram": "",
    "source": "From DCTE's event lists",
    "notes": "",
+   "website": "",
    "uses": 1,
    "last_used": ""
   },
@@ -7366,7 +7290,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-07"
+   "last_used": "2026-02-07",
+   "website": ""
   },
   {
    "id": "montgomery-college-takoma-park-dance-stu",
@@ -7385,7 +7310,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-11"
+   "last_used": "2026-07-11",
+   "website": ""
   },
   {
    "id": "montgomery-county-courthouse",
@@ -7404,7 +7330,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-16"
+   "last_used": "2026-03-16",
+   "website": ""
   },
   {
    "id": "mount-purrton-cat-cafe",
@@ -7423,7 +7350,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-31"
+   "last_used": "2026-01-31",
+   "website": ""
   },
   {
    "id": "movement-gyms-crystal-city",
@@ -7442,7 +7370,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-17"
+   "last_used": "2025-10-17",
+   "website": ""
   },
   {
    "id": "movement-gyms-rockville",
@@ -7461,7 +7390,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-10"
+   "last_used": "2025-10-10",
+   "website": ""
   },
   {
    "id": "mt-pleasant-house-show-tba",
@@ -7480,7 +7410,8 @@
    "source": "Stomping Grounds",
    "notes": "Mt Pleasant NW DC, near the Smithsonian Zoological Park. Nearest buses: H2, H3, H4; S2, S9; 42, 43.",
    "uses": 1,
-   "last_used": "2026-05-31"
+   "last_used": "2026-05-31",
+   "website": ""
   },
   {
    "id": "mt-vernon-trail",
@@ -7499,7 +7430,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-08-08"
+   "last_used": "2026-08-08",
+   "website": ""
   },
   {
    "id": "new-image-community-baptist-church",
@@ -7518,7 +7450,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-08"
+   "last_used": "2026-01-08",
+   "website": ""
   },
   {
    "id": "northeast-neighborhood-library",
@@ -7537,7 +7470,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-05"
+   "last_used": "2026-03-05",
+   "website": ""
   },
   {
    "id": "open-door-baptist-church",
@@ -7556,7 +7490,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-01"
+   "last_used": "2025-11-01",
+   "website": ""
   },
   {
    "id": "past-tense-studio",
@@ -7575,7 +7510,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-12"
+   "last_used": "2025-10-12",
+   "website": ""
   },
   {
    "id": "peabody-heights-brewery",
@@ -7594,7 +7530,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-19"
+   "last_used": "2025-09-19",
+   "website": ""
   },
   {
    "id": "people-s-book",
@@ -7613,7 +7550,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-29"
+   "last_used": "2025-10-29",
+   "website": ""
   },
   {
    "id": "petworth-flea",
@@ -7632,7 +7570,8 @@
    "source": "Stomping Grounds",
    "notes": "Outdoor flea on the 800 block of Upshur St NW, Petworth. 40+ vendors \u2014 vintage, handmade, queer-vendor-heavy. Sister event to the long-running Upshur Street Craft Fair (started 14 years ago at Domku). Hosted by Lulabelle's, FLAS, Loyalty Bookstores.",
    "uses": 1,
-   "last_used": "2026-06-07"
+   "last_used": "2026-06-07",
+   "website": ""
   },
   {
    "id": "petworth-library",
@@ -7651,7 +7590,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-07-26"
+   "last_used": "2025-07-26",
+   "website": ""
   },
   {
    "id": "petworth-neighborhood-library",
@@ -7670,7 +7610,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-22"
+   "last_used": "2025-11-22",
+   "website": ""
   },
   {
    "id": "pie-shop",
@@ -7689,7 +7630,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-05"
+   "last_used": "2026-02-05",
+   "website": ""
   },
   {
    "id": "pilar-bar",
@@ -7708,7 +7650,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-11"
+   "last_used": "2025-12-11",
+   "website": ""
   },
   {
    "id": "pinstripes",
@@ -7727,7 +7670,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-27"
+   "last_used": "2026-03-27",
+   "website": ""
   },
   {
    "id": "pitchers",
@@ -7746,7 +7690,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-31"
+   "last_used": "2026-05-31",
+   "website": ""
   },
   {
    "id": "pop-fizz-bar",
@@ -7765,7 +7710,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-14"
+   "last_used": "2025-12-14",
+   "website": ""
   },
   {
    "id": "prima-dc",
@@ -7784,7 +7730,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-05"
+   "last_used": "2025-12-05",
+   "website": ""
   },
   {
    "id": "prospect-park",
@@ -7803,7 +7750,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-08-01"
+   "last_used": "2026-08-01",
+   "website": ""
   },
   {
    "id": "protest-pizza-and-bar",
@@ -7822,7 +7770,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-16"
+   "last_used": "2026-07-16",
+   "website": ""
   },
   {
    "id": "pure-panic-comics",
@@ -7841,7 +7790,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-25"
+   "last_used": "2026-07-25",
+   "website": ""
   },
   {
    "id": "raven-s-coven",
@@ -7860,26 +7810,8 @@
    "source": "Stomping Grounds",
    "notes": "Queer-friendly Hyattsville space \u2014 a short Green Line ride from DC. Hosts The Before's Fish Fry Fundraver.",
    "uses": 1,
-   "last_used": "2026-05-31"
-  },
-  {
-   "id": "red-bear",
-   "name": "Red Bear",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2025-07-29"
+   "last_used": "2026-05-31",
+   "website": ""
   },
   {
    "id": "red-dirt-studio",
@@ -7898,7 +7830,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-28"
+   "last_used": "2026-06-28",
+   "website": ""
   },
   {
    "id": "rehoboth-beach",
@@ -7917,7 +7850,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-25"
+   "last_used": "2026-07-25",
+   "website": ""
   },
   {
    "id": "renwick-gallery",
@@ -7936,7 +7870,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-30"
+   "last_used": "2025-11-30",
+   "website": ""
   },
   {
    "id": "restoration-station",
@@ -7955,26 +7890,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-07"
-  },
-  {
-   "id": "revolt-check-if-chanced",
-   "name": "Revolt/check if chanced",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": ""
+   "last_used": "2025-09-07",
+   "website": ""
   },
   {
    "id": "rock-creek-park-shoreham-exercise-course",
@@ -7993,7 +7910,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-14"
+   "last_used": "2026-03-14",
+   "website": ""
   },
   {
    "id": "saint-martin-of-tours-church",
@@ -8012,7 +7930,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-18"
+   "last_used": "2026-01-18",
+   "website": ""
   },
   {
    "id": "sandy-point-state-park",
@@ -8031,7 +7950,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-27"
+   "last_used": "2026-06-27",
+   "website": ""
   },
   {
    "id": "shanklin-hall",
@@ -8050,26 +7970,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-08"
-  },
-  {
-   "id": "showtime",
-   "name": "Showtime",
-   "address": "113 Rhode Island Ave NW (Bloomingdale)",
-   "lat": 38.9168,
-   "lng": -77.0123,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "https://www.instagram.com/showtimedc/",
-   "source": "Stomping Grounds",
-   "notes": "Tiny Bloomingdale lounge at 113 Rhode Island Ave NW. Punch Drink-rated, jukebox-driven. Hosts DC Dyke Night every Wednesday \u2014 the long-running weekly gathering that predates most current dyke parties.",
-   "uses": 1,
-   "last_used": "2026-05-31"
+   "last_used": "2026-05-08",
+   "website": ""
   },
   {
    "id": "silver-branch-brewing",
@@ -8088,7 +7990,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-22"
+   "last_used": "2026-05-22",
+   "website": ""
   },
   {
    "id": "silver-spring-civic-center",
@@ -8107,7 +8010,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-05-29"
+   "last_used": "2026-05-29",
+   "website": ""
   },
   {
    "id": "silver-spring-united-methodist-church",
@@ -8126,45 +8030,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-28"
-  },
-  {
-   "id": "sinners-and-saints-death-punch-mixxed",
-   "name": "Sinners & Saints / Death Punch / Mixxed",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-02-10"
-  },
-  {
-   "id": "smithsonian-metro-to-hains-point",
-   "name": "Smithsonian Metro to Hains Point",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-01-17"
+   "last_used": "2026-07-28",
+   "website": ""
   },
   {
    "id": "southeast-corner-of-nats-park",
@@ -8183,7 +8050,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-13"
+   "last_used": "2025-09-13",
+   "website": ""
   },
   {
    "id": "southwest-library",
@@ -8202,7 +8070,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-09"
+   "last_used": "2026-07-09",
+   "website": ""
   },
   {
    "id": "st-edgewood-farm",
@@ -8221,7 +8090,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-14"
+   "last_used": "2025-09-14",
+   "website": ""
   },
   {
    "id": "st-anne-s-parish",
@@ -8240,7 +8110,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-16"
+   "last_used": "2026-03-16",
+   "website": ""
   },
   {
    "id": "st-elmos-old-town-alexandria-va",
@@ -8259,7 +8130,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-07-25"
+   "last_used": "2025-07-25",
+   "website": ""
   },
   {
    "id": "st-stephen-and-the-incarnation-episcopal",
@@ -8278,7 +8150,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-22"
+   "last_used": "2025-11-22",
+   "website": ""
   },
   {
    "id": "stfu-navy-yard",
@@ -8297,7 +8170,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-17"
+   "last_used": "2026-01-17",
+   "website": ""
   },
   {
    "id": "sycamore-and-oak",
@@ -8316,7 +8190,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-31"
+   "last_used": "2026-07-31",
+   "website": ""
   },
   {
    "id": "takoma-park-gazebo",
@@ -8335,7 +8210,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-07"
+   "last_used": "2026-06-07",
+   "website": ""
   },
   {
    "id": "takoma-spark",
@@ -8354,26 +8230,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-06"
-  },
-  {
-   "id": "the-dc-lgbtq-community-center-and-reelab",
-   "name": "The DC LGBTQ+ Community Center & ReelAbilities Film Festival",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-02-28"
+   "last_used": "2026-06-06",
+   "website": ""
   },
   {
    "id": "the-denim-collection",
@@ -8392,7 +8250,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-31"
+   "last_used": "2026-07-31",
+   "website": ""
   },
   {
    "id": "the-music-dept",
@@ -8411,7 +8270,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-06"
+   "last_used": "2026-03-06",
+   "website": ""
   },
   {
    "id": "the-ottobar-baltimore",
@@ -8430,7 +8290,8 @@
    "source": "Stomping Grounds",
    "notes": "Iconic Baltimore music venue on Howard St. The Reapers Rogue plays here \u2014 a road trip pin (no DC hunt route yet).",
    "uses": 1,
-   "last_used": "2026-05-28"
+   "last_used": "2026-05-28",
+   "website": ""
   },
   {
    "id": "the-phillips-collection",
@@ -8449,7 +8310,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-04"
+   "last_used": "2026-06-04",
+   "website": ""
   },
   {
    "id": "the-pocket",
@@ -8468,7 +8330,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-20"
+   "last_used": "2026-06-20",
+   "website": ""
   },
   {
    "id": "the-stew",
@@ -8487,7 +8350,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-17"
+   "last_used": "2026-01-17",
+   "website": ""
   },
   {
    "id": "the-theater-lab",
@@ -8506,7 +8370,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-04-22"
+   "last_used": "2026-04-22",
+   "website": ""
   },
   {
    "id": "the-writer-s-center",
@@ -8525,7 +8390,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-06"
+   "last_used": "2025-11-06",
+   "website": ""
   },
   {
    "id": "the-yards",
@@ -8544,7 +8410,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-22"
+   "last_used": "2026-07-22",
+   "website": ""
   },
   {
    "id": "unitarian-universalist-church-of-arlingt",
@@ -8563,7 +8430,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-29"
+   "last_used": "2026-03-29",
+   "website": ""
   },
   {
    "id": "unitarian-universalist-congregation-of-r",
@@ -8582,7 +8450,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-20"
+   "last_used": "2026-06-20",
+   "website": ""
   },
   {
    "id": "university-of-dc-student-center",
@@ -8601,7 +8470,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-09-06"
+   "last_used": "2025-09-06",
+   "website": ""
   },
   {
    "id": "upper-senate-park",
@@ -8620,26 +8490,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-01-14"
-  },
-  {
-   "id": "us-capitol-and-washington-city-church-of",
-   "name": "US Capitol & Washington City Church of Brethren",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "wheelchair": "Unknown",
-   "never_accessible": "No",
-   "asl": "",
-   "access_notes": "",
-   "access_source": "",
-   "access_checked": "",
-   "metro": "",
-   "instagram": "",
-   "source": "From DCTE's event lists",
-   "notes": "",
-   "uses": 1,
-   "last_used": "2026-05-16"
+   "last_used": "2026-01-14",
+   "website": ""
   },
   {
    "id": "us-district-court",
@@ -8658,7 +8510,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-19"
+   "last_used": "2025-11-19",
+   "website": ""
   },
   {
    "id": "us-institute-of-peace",
@@ -8677,7 +8530,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-19"
+   "last_used": "2026-02-19",
+   "website": ""
   },
   {
    "id": "virginia-highlands-park",
@@ -8696,7 +8550,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-07-11"
+   "last_used": "2026-07-11",
+   "website": ""
   },
   {
    "id": "whole-foods-navy-yard",
@@ -8715,7 +8570,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-12-20"
+   "last_used": "2025-12-20",
+   "website": ""
   },
   {
    "id": "whole-foods-p-street-nw",
@@ -8734,7 +8590,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-11-25"
+   "last_used": "2025-11-25",
+   "website": ""
   },
   {
    "id": "wok-n-roll-karaoke",
@@ -8753,7 +8610,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-06-27"
+   "last_used": "2026-06-27",
+   "website": ""
   },
   {
    "id": "woodley-park-zoo-adams-morgan-metro-stat",
@@ -8772,7 +8630,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-03-07"
+   "last_used": "2026-03-07",
+   "website": ""
   },
   {
    "id": "woodridge-library",
@@ -8791,7 +8650,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2026-02-25"
+   "last_used": "2026-02-25",
+   "website": ""
   },
   {
    "id": "yoga-district-petworth",
@@ -8810,7 +8670,8 @@
    "source": "From DCTE's event lists",
    "notes": "",
    "uses": 1,
-   "last_used": "2025-10-25"
+   "last_used": "2025-10-25",
+   "website": ""
   },
   {
    "id": "caf-u",
@@ -8829,7 +8690,8 @@
    "source": "Stomping Grounds",
    "notes": "Open 7am-5pm daily. La Colombe coffee, Bullfrog bagels, Sweets by Sam, fresh juice. The U Street corridor's daily ritual.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "congressional-cemetery-lgbtq-section",
@@ -8848,7 +8710,8 @@
    "source": "Stomping Grounds",
    "notes": "The FIRST LGBTQ+ section of a cemetery in the U.S. \u2014 began with Leonard Matlovich's grave in 1988. Tours offered.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "dupont-circle-freshfarm-market",
@@ -8867,7 +8730,8 @@
    "source": "Stomping Grounds",
    "notes": "Sunday mornings 8:30am-1:30pm. The queer-friendly weekend ritual. Founded 1997.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "dyke-ellington-bridge",
@@ -8886,7 +8750,8 @@
    "source": "Stomping Grounds",
    "notes": "The bridge between Woodley Park and Adams Morgan. Re-christened 'Dyke Ellington Bridge' by us \ud83d\udc9b. Yell something legal at the creek below. The view at golden hour is unholy.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "eastern-market",
@@ -8905,7 +8770,8 @@
    "source": "Stomping Grounds",
    "notes": "Historic public market \u2014 Sat & Sun outdoor flea + farmers market. Listed in queer-DC tourism guides.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "emissary-coffee",
@@ -8924,7 +8790,8 @@
    "source": "Stomping Grounds",
    "notes": "Independent coffeehouse in Dupont \u2014 if the barista is cute, get the number.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "food-pantry-1701-q-st-nw",
@@ -8943,7 +8810,8 @@
    "source": "Stomping Grounds",
    "notes": "Destination Tomorrow \u2014 free food Fridays",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "howard-university",
@@ -8962,7 +8830,8 @@
    "source": "Stomping Grounds",
    "notes": "The Mecca. Storied HBCU with deep Black queer history \u2014 Audre Lorde lectured here.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "la-cosecha",
@@ -8981,7 +8850,8 @@
    "source": "DCTE Venue access",
    "notes": "",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "lafayette-square",
@@ -9000,7 +8870,8 @@
    "source": "Stomping Grounds",
    "notes": "Site of the first organized gay rights picket \u2014 April 17, 1965.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "melvin-c-hazen-park",
@@ -9019,7 +8890,8 @@
    "source": "Stomping Grounds",
    "notes": "\u26a0\ufe0f In 2022 the NPS removed Hazen's name from the trail after research revealed he enforced racist housing policies as DC's first commissioner. The renaming is in flux \u2014 honor that history.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "mlk-memorial-library",
@@ -9038,7 +8910,8 @@
    "source": "Stomping Grounds",
    "notes": "Tabletop Sunday with DC Gaymers",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "mola-dc",
@@ -9057,7 +8930,8 @@
    "source": "Stomping Grounds",
    "notes": "Caribbean empanadas in Adams Morgan. Our official sponsor reward. Fri 5pm-10pm, Sat 1pm-10pm, Sun 1pm-8pm.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "ripple",
@@ -9076,7 +8950,8 @@
    "source": "Stomping Grounds",
    "notes": "Cozy farm-to-table Cleveland Park dinner spot.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "rock-creek-park",
@@ -9095,7 +8970,8 @@
    "source": "Stomping Grounds",
    "notes": "1,754 acres of woodland cutting through NW DC. Free. Bring water.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "rye-bunny",
@@ -9114,7 +8990,8 @@
    "source": "Stomping Grounds",
    "notes": "New (April 2026) from the team behind Tail Up Goat. Adams Morgan dinner.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "sankofa-video-books-and-caf",
@@ -9133,7 +9010,8 @@
    "source": "Stomping Grounds",
    "notes": "Black-owned cafe and bookstore right across from Howard's main gate. Pan-African film/lit hub since 1998.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "solly-s-u-street-tavern",
@@ -9152,7 +9030,8 @@
    "source": "Stomping Grounds",
    "notes": "KOSTUME KARAOKE every Thursday 8pm-1am AND Saturday 7pm-1am. Free. Iconic.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "the-little-gay-pub",
@@ -9171,7 +9050,8 @@
    "source": "Stomping Grounds",
    "notes": "Newer queer pub. Cozy, welcoming, lots of trivia/karaoke nights.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "tregaron-conservancy",
@@ -9190,7 +9070,8 @@
    "source": "Stomping Grounds",
    "notes": "13-acre free public garden with a pond. Cleveland Park's hidden sapphic Thoreau spot.",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   },
   {
    "id": "the-cheeto-zone",
@@ -9209,7 +9090,8 @@
    "source": "Stomping Grounds",
    "notes": "the orange one lives here \u00b7 keep walking \ud83d\udc4b",
    "uses": 0,
-   "last_used": ""
+   "last_used": "",
+   "website": ""
   }
  ],
  "organizers": [
@@ -9217,7 +9099,6 @@
    "id": "O-001",
    "name": "DC Trans Expansive",
    "link": "https://www.instagram.com/dctransexpansive/",
-   "instagram": "https://www.instagram.com/dctransexpansive/",
    "kind": "",
    "vetted": "Yes",
    "check_day": "",
@@ -9227,7 +9108,6 @@
    "id": "O-002",
    "name": "Social Expanse",
    "link": "https://dc-queer-calendar.emergent.host/",
-   "instagram": "",
    "kind": "",
    "vetted": "Yes",
    "check_day": "",
@@ -9237,7 +9117,6 @@
    "id": "O-003",
    "name": "As You Are",
    "link": "https://www.instagram.com/asyouaredc",
-   "instagram": "https://www.instagram.com/asyouaredc",
    "kind": "Bar/club//food",
    "vetted": "Yes",
    "check_day": "Wed",
@@ -9247,7 +9126,6 @@
    "id": "O-004",
    "name": "Black Cat",
    "link": "https://www.blackcatdc.com/schedule.html",
-   "instagram": "",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9257,7 +9135,6 @@
    "id": "O-005",
    "name": "DC9",
    "link": "https://dc9.club/events/",
-   "instagram": "",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9267,7 +9144,6 @@
    "id": "O-006",
    "name": "Dew Drop Inn",
    "link": "https://www.instagram.com/thedewdropinndc/",
-   "instagram": "https://www.instagram.com/thedewdropinndc/",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9277,7 +9153,6 @@
    "id": "O-007",
    "name": "Friends of Dorothy Cafe",
    "link": "https://www.instagram.com/friendsofdorothycafe/",
-   "instagram": "https://www.instagram.com/friendsofdorothycafe/",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9287,7 +9162,6 @@
    "id": "O-008",
    "name": "Sinners & Saints",
    "link": "https://www.instagram.com/sinnersandsaintsdc",
-   "instagram": "https://www.instagram.com/sinnersandsaintsdc",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9297,7 +9171,6 @@
    "id": "O-009",
    "name": "Songbyrd",
    "link": "https://songbyrddc.com/events/",
-   "instagram": "",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9307,7 +9180,6 @@
    "id": "O-010",
    "name": "Spark Social House",
    "link": "https://www.instagram.com/sparksocialdc",
-   "instagram": "https://www.instagram.com/sparksocialdc",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9317,7 +9189,6 @@
    "id": "O-011",
    "name": "Thurst Lounge",
    "link": "https://www.instagram.com/thurstlounge/",
-   "instagram": "https://www.instagram.com/thurstlounge/",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9327,7 +9198,6 @@
    "id": "O-012",
    "name": "Trade",
    "link": "https://www.instagram.com/tradebardc",
-   "instagram": "https://www.instagram.com/tradebardc",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9337,7 +9207,6 @@
    "id": "O-013",
    "name": "Transmission",
    "link": "https://linktr.ee/transmissiondc",
-   "instagram": "",
    "kind": "Bar/club/music/food",
    "vetted": "Yes",
    "check_day": "",
@@ -9347,7 +9216,6 @@
    "id": "O-014",
    "name": "Dandelion Collective",
    "link": "https://www.instagram.com/dandelioncollectivedc",
-   "instagram": "https://www.instagram.com/dandelioncollectivedc",
    "kind": "Other space",
    "vetted": "Yes",
    "check_day": "",
@@ -9357,7 +9225,6 @@
    "id": "O-015",
    "name": "Femme Fatale DC",
    "link": "https://www.femmefataledc.com/events",
-   "instagram": "",
    "kind": "Other space",
    "vetted": "Yes",
    "check_day": "",
@@ -9367,7 +9234,6 @@
    "id": "O-016",
    "name": "MoCo Pride Center",
    "link": "https://www.mocopridefamily.org/events",
-   "instagram": "",
    "kind": "Other space",
    "vetted": "Yes",
    "check_day": "",
@@ -9377,7 +9243,6 @@
    "id": "O-017",
    "name": "Rhizome",
    "link": "https://www.rhizomedc.org/new-events",
-   "instagram": "",
    "kind": "Other space",
    "vetted": "Yes",
    "check_day": "",
@@ -9387,7 +9252,6 @@
    "id": "O-018",
    "name": "The DC LGBTQ+ Community Center",
    "link": "https://thedccenter.org/calendar/",
-   "instagram": "",
    "kind": "Other space",
    "vetted": "Yes",
    "check_day": "",
@@ -9397,7 +9261,6 @@
    "id": "O-019",
    "name": "A7A",
    "link": "https://www.instagram.com/a7a.dmv/",
-   "instagram": "https://www.instagram.com/a7a.dmv/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9407,7 +9270,6 @@
    "id": "O-020",
    "name": "DC Abortion Fund",
    "link": "https://www.instagram.com/dcabortionfund/",
-   "instagram": "https://www.instagram.com/dcabortionfund/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9417,7 +9279,6 @@
    "id": "O-021",
    "name": "DC Mutual Aid Apothecary",
    "link": "https://www.instagram.com/dcmutualaidapothecary/",
-   "instagram": "https://www.instagram.com/dcmutualaidapothecary/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9427,7 +9288,6 @@
    "id": "O-022",
    "name": "DC Trans Abolitionist Collective",
    "link": "https://www.instagram.com/dctransabolitionistco/",
-   "instagram": "https://www.instagram.com/dctransabolitionistco/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9437,7 +9297,6 @@
    "id": "O-023",
    "name": "DC Ward 1 Mutual Aid",
    "link": "https://www.instagram.com/dcw1mutualaid/",
-   "instagram": "https://www.instagram.com/dcw1mutualaid/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9447,7 +9306,6 @@
    "id": "O-024",
    "name": "Destination Tomorrow",
    "link": "https://www.instagram.com/destinationtomorrow452?igsh=MW5id3poam12bmFoYQ==",
-   "instagram": "https://www.instagram.com/destinationtomorrow452?igsh=MW5id3poam12bmFoYQ==",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9457,7 +9315,6 @@
    "id": "O-025",
    "name": "East of the River Mutual Aid",
    "link": "https://www.instagram.com/eormutualaid/",
-   "instagram": "https://www.instagram.com/eormutualaid/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9467,7 +9324,6 @@
    "id": "O-026",
    "name": "Feed The People",
    "link": "https://www.instagram.com/ftpmutualaid/",
-   "instagram": "https://www.instagram.com/ftpmutualaid/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9477,7 +9333,6 @@
    "id": "O-027",
    "name": "Food Not Bombs DC",
    "link": "https://www.instagram.com/foodnotbombsdc/",
-   "instagram": "https://www.instagram.com/foodnotbombsdc/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9487,7 +9342,6 @@
    "id": "O-028",
    "name": "Gaza Thrift",
    "link": "https://www.instagram.com/gazathrift/",
-   "instagram": "https://www.instagram.com/gazathrift/",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9497,7 +9351,6 @@
    "id": "O-029",
    "name": "Hearthstone DC",
    "link": "https://www.instagram.com/hearthstone.dc",
-   "instagram": "https://www.instagram.com/hearthstone.dc",
    "kind": "Mutual aid",
    "vetted": "Yes",
    "check_day": "",
@@ -9507,7 +9360,6 @@
    "id": "O-030",
    "name": "BAWG MDC DSA",
    "link": "https://linktr.ee/bawg_mdcdsa",
-   "instagram": "",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9517,7 +9369,6 @@
    "id": "O-031",
    "name": "Bol Co-op",
    "link": "https://withfriends.co/bol/events:category=all",
-   "instagram": "",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9527,7 +9378,6 @@
    "id": "O-032",
    "name": "DC For Palestine",
    "link": "https://www.instagram.com/dc4palestine/",
-   "instagram": "https://www.instagram.com/dc4palestine/",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9537,7 +9387,6 @@
    "id": "O-033",
    "name": "DC Peace Team",
    "link": "https://www.dcpeaceteam.org/upcoming-training-events",
-   "instagram": "",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9547,7 +9396,6 @@
    "id": "O-034",
    "name": "DMV Palestinian Youth Movement",
    "link": "https://www.instagram.com/dmvpym/",
-   "instagram": "https://www.instagram.com/dmvpym/",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9557,7 +9405,6 @@
    "id": "O-035",
    "name": "Free DC Project",
    "link": "https://freedcproject.org/event-list",
-   "instagram": "",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9567,7 +9414,6 @@
    "id": "O-036",
    "name": "Harriet's Wildest Dreams",
    "link": "https://www.mobilize.us/hwd/",
-   "instagram": "",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9577,7 +9423,6 @@
    "id": "O-037",
    "name": "Team Rayceen",
    "link": "https://www.instagram.com/teamrayceen",
-   "instagram": "https://www.instagram.com/teamrayceen",
    "kind": "Political",
    "vetted": "Yes",
    "check_day": "",
@@ -9587,7 +9432,6 @@
    "id": "O-038",
    "name": "DCATS",
    "link": "https://partiful.com/u/BdEAydlqwubpLlbJvfTa",
-   "instagram": "",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9597,7 +9441,6 @@
    "id": "O-039",
    "name": "Flux DC",
    "link": "https://www.instagram.com/flux_dc/",
-   "instagram": "https://www.instagram.com/flux_dc/",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9607,7 +9450,6 @@
    "id": "O-040",
    "name": "Jessica Austin",
    "link": "https://www.instagram.com/thetransjessicaaustin?igsh=NnRkaW5wN2FyODhn",
-   "instagram": "https://www.instagram.com/thetransjessicaaustin?igsh=NnRkaW5wN2FyODhn",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9617,7 +9459,6 @@
    "id": "O-041",
    "name": "Maryland Trans* Unity",
    "link": "https://marylandtransunity.org/calendar/",
-   "instagram": "",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9627,7 +9468,6 @@
    "id": "O-042",
    "name": "Transform Gender",
    "link": "https://www.instagram.com/transformgender?igsh=MXFiN25jaTFyYzZheg==",
-   "instagram": "https://www.instagram.com/transformgender?igsh=MXFiN25jaTFyYzZheg==",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9637,7 +9477,6 @@
    "id": "O-043",
    "name": "Trans Latinx DMV",
    "link": "https://www.instagram.com/translatinxdmv",
-   "instagram": "https://www.instagram.com/translatinxdmv",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9647,7 +9486,6 @@
    "id": "O-044",
    "name": "Trans Maryland",
    "link": "https://www.instagram.com/transmaryland/",
-   "instagram": "https://www.instagram.com/transmaryland/",
    "kind": "Trans org",
    "vetted": "Yes",
    "check_day": "",
@@ -9657,7 +9495,6 @@
    "id": "O-045",
    "name": "Aqua DC",
    "link": "https://www.instagram.com/aqua_dc",
-   "instagram": "https://www.instagram.com/aqua_dc",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9667,7 +9504,6 @@
    "id": "O-046",
    "name": "DC Dyke March",
    "link": "https://www.instagram.com/dcdykemarch/",
-   "instagram": "https://www.instagram.com/dcdykemarch/",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9677,7 +9513,6 @@
    "id": "O-047",
    "name": "DC Queer Muslims",
    "link": "https://www.instagram.com/dcqueermuslims/",
-   "instagram": "https://www.instagram.com/dcqueermuslims/",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9687,7 +9522,6 @@
    "id": "O-048",
    "name": "Free Queer Range Day",
    "link": "https://www.instagram.com/fqrd.dmv/",
-   "instagram": "https://www.instagram.com/fqrd.dmv/",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9697,7 +9531,6 @@
    "id": "O-049",
    "name": "Indigiqueer DC",
    "link": "https://www.instagram.com/indigequeer.dc?igsh=MXNpYWM2Mmc2d3Nldg==",
-   "instagram": "https://www.instagram.com/indigequeer.dc?igsh=MXNpYWM2Mmc2d3Nldg==",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9707,7 +9540,6 @@
    "id": "O-050",
    "name": "Khush DC",
    "link": "https://www.instagram.com/khushdc",
-   "instagram": "https://www.instagram.com/khushdc",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9717,7 +9549,6 @@
    "id": "O-051",
    "name": "KQT DC",
    "link": "https://www.instagram.com/kqtindc/",
-   "instagram": "https://www.instagram.com/kqtindc/",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9727,7 +9558,6 @@
    "id": "O-052",
    "name": "Lavender Evolutions",
    "link": "https://www.instagram.com/lavender.evolutions",
-   "instagram": "https://www.instagram.com/lavender.evolutions",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9737,7 +9567,6 @@
    "id": "O-053",
    "name": "Plush DMV",
    "link": "https://www.instagram.com/plushdmv",
-   "instagram": "https://www.instagram.com/plushdmv",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9747,7 +9576,6 @@
    "id": "O-054",
    "name": "Queeribbeans of DMV",
    "link": "https://www.instagram.com/queeribbeansofdmv",
-   "instagram": "https://www.instagram.com/queeribbeansofdmv",
    "kind": "Queer org",
    "vetted": "Yes",
    "check_day": "",
@@ -9757,7 +9585,6 @@
    "id": "O-055",
    "name": "Covid Safer DMV",
    "link": "https://www.instagram.com/covidsaferdmv/",
-   "instagram": "https://www.instagram.com/covidsaferdmv/",
    "kind": "Other community",
    "vetted": "Yes",
    "check_day": "",
@@ -9767,7 +9594,6 @@
    "id": "O-056",
    "name": "Deaf City Events",
    "link": "https://www.instagram.com/deafcityevents/",
-   "instagram": "https://www.instagram.com/deafcityevents/",
    "kind": "Other community",
    "vetted": "Yes",
    "check_day": "",
@@ -9777,7 +9603,6 @@
    "id": "O-057",
    "name": "DC Dyke Climb",
    "link": "https://www.instagram.com/dcdykeclimb/",
-   "instagram": "https://www.instagram.com/dcdykeclimb/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9787,7 +9612,6 @@
    "id": "O-058",
    "name": "DC Pynk Run Club",
    "link": "https://www.instagram.com/dcpynk/",
-   "instagram": "https://www.instagram.com/dcpynk/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9797,7 +9621,6 @@
    "id": "O-059",
    "name": "DC Queer Bikes",
    "link": "https://dcqueerbikes.neocities.org/#schedule",
-   "instagram": "",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9807,7 +9630,6 @@
    "id": "O-060",
    "name": "DMV Tgirl Baseball",
    "link": "https://www.instagram.com/dmvtgirlbaseball/",
-   "instagram": "https://www.instagram.com/dmvtgirlbaseball/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9817,7 +9639,6 @@
    "id": "O-061",
    "name": "DC Transball Meetups",
    "link": "https://www.instagram.com/dctransballmeetups/",
-   "instagram": "https://www.instagram.com/dctransballmeetups/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9827,7 +9648,6 @@
    "id": "O-062",
    "name": "DC Trans-Masc Kickball",
    "link": "https://www.instagram.com/dc.tmasc.kickball/",
-   "instagram": "https://www.instagram.com/dc.tmasc.kickball/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9837,7 +9657,6 @@
    "id": "O-063",
    "name": "Federal Triangles Soccer Club",
    "link": "https://www.instagram.com/ftsc_dc",
-   "instagram": "https://www.instagram.com/ftsc_dc",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9847,7 +9666,6 @@
    "id": "O-064",
    "name": "Queer Oil Wrestling",
    "link": "https://www.instagram.com/queeroilwrestling/",
-   "instagram": "https://www.instagram.com/queeroilwrestling/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9857,7 +9675,6 @@
    "id": "O-065",
    "name": "Queer DMV Fight Club",
    "link": "https://www.instagram.com/queer_dmv_fightclub/",
-   "instagram": "https://www.instagram.com/queer_dmv_fightclub/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9867,7 +9684,6 @@
    "id": "O-066",
    "name": "Stonewall Climb",
    "link": "https://www.instagram.com/stonewallclimb/",
-   "instagram": "https://www.instagram.com/stonewallclimb/",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9877,7 +9693,6 @@
    "id": "O-067",
    "name": "Trans Fitness DC",
    "link": "https://www.instagram.com/trans_fitness_dc",
-   "instagram": "https://www.instagram.com/trans_fitness_dc",
    "kind": "Sports",
    "vetted": "Yes",
    "check_day": "",
@@ -9887,7 +9702,6 @@
    "id": "O-068",
    "name": "Crackin' Up Queer Comedy",
    "link": "https://www.instagram.com/crackinupqueercomedy/",
-   "instagram": "https://www.instagram.com/crackinupqueercomedy/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9897,7 +9711,6 @@
    "id": "O-069",
    "name": "DC Rawhides",
    "link": "https://dcrawhides.com/event-calendar/",
-   "instagram": "",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9907,7 +9720,6 @@
    "id": "O-070",
    "name": "DMV Kiki Nights",
    "link": "https://www.instagram.com/dmvkikinights/",
-   "instagram": "https://www.instagram.com/dmvkikinights/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9917,7 +9729,6 @@
    "id": "O-071",
    "name": "Electric Euphoria",
    "link": "https://www.instagram.com/electriceuphoriadc",
-   "instagram": "https://www.instagram.com/electriceuphoriadc",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9927,7 +9738,6 @@
    "id": "O-072",
    "name": "Glass Class DC",
    "link": "https://www.instagram.com/glassclassdc/?hl=en",
-   "instagram": "https://www.instagram.com/glassclassdc/?hl=en",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9937,7 +9747,6 @@
    "id": "O-073",
    "name": "Kink 'n' Draw",
    "link": "https://www.instagram.com/kinkndraw",
-   "instagram": "https://www.instagram.com/kinkndraw",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9947,7 +9756,6 @@
    "id": "O-074",
    "name": "Lilac Peril",
    "link": "https://www.instagram.com/lilacperil/",
-   "instagram": "https://www.instagram.com/lilacperil/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9957,7 +9765,6 @@
    "id": "O-075",
    "name": "Living Lesbian Archive",
    "link": "https://www.instagram.com/livinglesbianarchive/",
-   "instagram": "https://www.instagram.com/livinglesbianarchive/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9967,7 +9774,6 @@
    "id": "O-076",
    "name": "Merry Pin",
    "link": "https://www.merrypindc.com/events",
-   "instagram": "",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9977,7 +9783,6 @@
    "id": "O-077",
    "name": "MotorMouth",
    "link": "https://www.instagram.com/motormouthco/",
-   "instagram": "https://www.instagram.com/motormouthco/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9987,7 +9792,6 @@
    "id": "O-078",
    "name": "QT Club",
    "link": "https://www.instagram.com/qtclub.dc/",
-   "instagram": "https://www.instagram.com/qtclub.dc/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -9997,7 +9801,6 @@
    "id": "O-079",
    "name": "QT Fusion",
    "link": "https://www.instagram.com/qtfusion",
-   "instagram": "https://www.instagram.com/qtfusion",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10007,7 +9810,6 @@
    "id": "O-080",
    "name": "Queer Crayon Club",
    "link": "https://www.instagram.com/queercrayonclub",
-   "instagram": "https://www.instagram.com/queercrayonclub",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10017,7 +9819,6 @@
    "id": "O-081",
    "name": "Queer Tango Collective",
    "link": "https://www.instagram.com/dc.queer.tango.collective/",
-   "instagram": "https://www.instagram.com/dc.queer.tango.collective/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10027,7 +9828,6 @@
    "id": "O-082",
    "name": "Rumba Queer",
    "link": "https://linktr.ee/rumbaqueer",
-   "instagram": "",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10037,7 +9837,6 @@
    "id": "O-083",
    "name": "Workshops by Dom",
    "link": "https://www.instagram.com/workshopsbydom/",
-   "instagram": "https://www.instagram.com/workshopsbydom/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10047,7 +9846,6 @@
    "id": "O-084",
    "name": "Znl (Thirdspace)",
    "link": "https://www.instagram.com/znl.fyi/",
-   "instagram": "https://www.instagram.com/znl.fyi/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10057,7 +9855,6 @@
    "id": "O-085",
    "name": "Black Queer Musical Collective",
    "link": "https://www.instagram.com/officialbqmc/",
-   "instagram": "https://www.instagram.com/officialbqmc/",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10067,7 +9864,6 @@
    "id": "O-086",
    "name": "DC Gaymers",
    "link": "https://www.instagram.com/dc.gaymers/",
-   "instagram": "https://www.instagram.com/dc.gaymers/",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10077,7 +9873,6 @@
    "id": "O-087",
    "name": "DC Plant Swap",
    "link": "https://www.instagram.com/dcplantswap/",
-   "instagram": "https://www.instagram.com/dcplantswap/",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10087,7 +9882,6 @@
    "id": "O-088",
    "name": "DC Trans Book Club",
    "link": "https://www.instagram.com/dctransbookclub/",
-   "instagram": "https://www.instagram.com/dctransbookclub/",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10097,7 +9891,6 @@
    "id": "O-089",
    "name": "Flower Potluck",
    "link": "https://www.instagram.com/flower.potluck.dmv/",
-   "instagram": "https://www.instagram.com/flower.potluck.dmv/",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10107,7 +9900,6 @@
    "id": "O-090",
    "name": "Little District Books",
    "link": "https://littledistrictbooks.com/collections/events",
-   "instagram": "",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10117,7 +9909,6 @@
    "id": "O-091",
    "name": "Queer Reading Night",
    "link": "https://www.instagram.com/queerreadingnightdc",
-   "instagram": "https://www.instagram.com/queerreadingnightdc",
    "kind": "Hobby",
    "vetted": "Yes",
    "check_day": "",
@@ -10127,7 +9918,6 @@
    "id": "O-092",
    "name": "Cagedbirds Productions",
    "link": "https://www.instagram.com/cagedbirdsproductions/",
-   "instagram": "https://www.instagram.com/cagedbirdsproductions/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10137,7 +9927,6 @@
    "id": "O-093",
    "name": "CliTerion Collection",
    "link": "https://www.instagram.com/clit.erion/",
-   "instagram": "https://www.instagram.com/clit.erion/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10147,7 +9936,6 @@
    "id": "O-094",
    "name": "DC Zine Fest",
    "link": "https://www.instagram.com/dczinefest",
-   "instagram": "https://www.instagram.com/dczinefest",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10157,7 +9945,6 @@
    "id": "O-095",
    "name": "DC's Different Drummers",
    "link": "https://www.instagram.com/dcsdifferentdrummers/",
-   "instagram": "https://www.instagram.com/dcsdifferentdrummers/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10167,7 +9954,6 @@
    "id": "O-096",
    "name": "dykes day",
    "link": "https://www.instagram.com/dykesday/",
-   "instagram": "https://www.instagram.com/dykesday/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10177,7 +9963,6 @@
    "id": "O-097",
    "name": "haus of bambi",
    "link": "https://www.instagram.com/hausofbambi/",
-   "instagram": "https://www.instagram.com/hausofbambi/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10187,7 +9972,6 @@
    "id": "O-098",
    "name": "Liberation Dance Project",
    "link": "https://www.instagram.com/liberationdanceproject",
-   "instagram": "https://www.instagram.com/liberationdanceproject",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10197,7 +9981,6 @@
    "id": "O-099",
    "name": "Nerdlesquefest",
    "link": "https://www.instagram.com/thenerdlesquefest/",
-   "instagram": "https://www.instagram.com/thenerdlesquefest/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10207,7 +9990,6 @@
    "id": "O-100",
    "name": "140+",
    "link": "https://www.instagram.com/140.plus",
-   "instagram": "https://www.instagram.com/140.plus",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10217,7 +9999,6 @@
    "id": "O-101",
    "name": "Alphabet Soup",
    "link": "https://linktr.ee/alphabetsoupevents",
-   "instagram": "",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10227,7 +10008,6 @@
    "id": "O-102",
    "name": "Blackbyrd Manor",
    "link": "https://www.instagram.com/blackbyrd_manor",
-   "instagram": "https://www.instagram.com/blackbyrd_manor",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10237,7 +10017,6 @@
    "id": "O-103",
    "name": "Body Shoppe",
    "link": "https://www.instagram.com/bodyshoppe.mp3/",
-   "instagram": "https://www.instagram.com/bodyshoppe.mp3/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10247,7 +10026,6 @@
    "id": "O-104",
    "name": "Dance Club",
    "link": "https://www.instagram.com/danceclub.link/",
-   "instagram": "https://www.instagram.com/danceclub.link/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10257,7 +10035,6 @@
    "id": "O-105",
    "name": "DC Dyke Night",
    "link": "https://www.instagram.com/dcdykenight/",
-   "instagram": "https://www.instagram.com/dcdykenight/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10267,7 +10044,6 @@
    "id": "O-106",
    "name": "DC Trans Picnics",
    "link": "https://www.instagram.com/dctranspicnics",
-   "instagram": "https://www.instagram.com/dctranspicnics",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10277,7 +10053,6 @@
    "id": "O-107",
    "name": "Deep Cvnt",
    "link": "https://www.instagram.com/deepcvntparty/",
-   "instagram": "https://www.instagram.com/deepcvntparty/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10287,7 +10062,6 @@
    "id": "O-108",
    "name": "Doll Coven DC",
    "link": "https://www.instagram.com/dollcovendc/",
-   "instagram": "https://www.instagram.com/dollcovendc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10297,7 +10071,6 @@
    "id": "O-109",
    "name": "Doll Factory",
    "link": "https://www.instagram.com/dollfactory.dmv/",
-   "instagram": "https://www.instagram.com/dollfactory.dmv/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10307,7 +10080,6 @@
    "id": "O-110",
    "name": "Femme Fatale",
    "link": "https://www.instagram.com/femmefatale.party/",
-   "instagram": "https://www.instagram.com/femmefatale.party/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10317,7 +10089,6 @@
    "id": "O-111",
    "name": "Flower Factory",
    "link": "https://www.instagram.com/flowerfactoryparty/",
-   "instagram": "https://www.instagram.com/flowerfactoryparty/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10327,7 +10098,6 @@
    "id": "O-112",
    "name": "Free Pxssy",
    "link": "https://www.instagram.com/freepxssy/",
-   "instagram": "https://www.instagram.com/freepxssy/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10337,7 +10107,6 @@
    "id": "O-113",
    "name": "FGT DC",
    "link": "https://www.instagram.com/f.g.t.dc/",
-   "instagram": "https://www.instagram.com/f.g.t.dc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10347,7 +10116,6 @@
    "id": "O-114",
    "name": "Fruit Punch",
    "link": "https://www.instagram.com/fruitpunch.dc/",
-   "instagram": "https://www.instagram.com/fruitpunch.dc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10357,7 +10125,6 @@
    "id": "O-115",
    "name": "FWB DC",
    "link": "https://www.instagram.com/fwb_dc",
-   "instagram": "https://www.instagram.com/fwb_dc",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10367,7 +10134,6 @@
    "id": "O-116",
    "name": "Gay Bay Day",
    "link": "https://www.instagram.com/gaybayday/",
-   "instagram": "https://www.instagram.com/gaybayday/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10377,7 +10143,6 @@
    "id": "O-117",
    "name": "Hell's Kitchen DC",
    "link": "https://www.instagram.com/hellskitchendc",
-   "instagram": "https://www.instagram.com/hellskitchendc",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10387,7 +10152,6 @@
    "id": "O-118",
    "name": "Juice Boxx",
    "link": "https://www.instagram.com/juiceboxxdmv",
-   "instagram": "https://www.instagram.com/juiceboxxdmv",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10397,7 +10161,6 @@
    "id": "O-119",
    "name": "Luv.202",
    "link": "https://www.instagram.com/xoxo.luv.202/",
-   "instagram": "https://www.instagram.com/xoxo.luv.202/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10407,7 +10170,6 @@
    "id": "O-120",
    "name": "Maricoteca",
    "link": "https://www.instagram.com/maricotecadc/",
-   "instagram": "https://www.instagram.com/maricotecadc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10417,7 +10179,6 @@
    "id": "O-121",
    "name": "Midnight FM",
    "link": "https://www.instagram.com/midnightfmdc/",
-   "instagram": "https://www.instagram.com/midnightfmdc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10427,7 +10188,6 @@
    "id": "O-122",
    "name": "Out N Bad",
    "link": "https://www.instagram.com/weoutandbad/",
-   "instagram": "https://www.instagram.com/weoutandbad/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10437,7 +10197,6 @@
    "id": "O-123",
    "name": "Pillow Talk",
    "link": "https://www.instagram.com/pillowtalkdmv/",
-   "instagram": "https://www.instagram.com/pillowtalkdmv/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10447,7 +10206,6 @@
    "id": "O-124",
    "name": "Queer Talk DC",
    "link": "https://www.instagram.com/queertalkdc/",
-   "instagram": "https://www.instagram.com/queertalkdc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10457,7 +10215,6 @@
    "id": "O-125",
    "name": "Slings and Arrows",
    "link": "https://www.instagram.com/slingsandarrowsdc/",
-   "instagram": "https://www.instagram.com/slingsandarrowsdc/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10467,7 +10224,6 @@
    "id": "O-126",
    "name": "Sweet Spot",
    "link": "https://www.instagram.com/sweetspotbaltimore/",
-   "instagram": "https://www.instagram.com/sweetspotbaltimore/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10477,7 +10233,6 @@
    "id": "O-127",
    "name": "The MoCo Lesbo",
    "link": "https://www.instagram.com/themocolesbo/",
-   "instagram": "https://www.instagram.com/themocolesbo/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10487,7 +10242,6 @@
    "id": "O-128",
    "name": "Thique",
    "link": "https://www.instagram.com/thique.party/",
-   "instagram": "https://www.instagram.com/thique.party/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10497,7 +10251,6 @@
    "id": "O-129",
    "name": "We're Not Dead",
    "link": "https://www.instagram.com/we.r.not.dead/",
-   "instagram": "https://www.instagram.com/we.r.not.dead/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10507,7 +10260,6 @@
    "id": "O-130",
    "name": "Xunt",
    "link": "https://www.instagram.com/xuntxuntxuntxunt/",
-   "instagram": "https://www.instagram.com/xuntxuntxuntxunt/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10517,7 +10269,6 @@
    "id": "O-131",
    "name": "Greetings, From Queer Mountain",
    "link": "https://www.instagram.com/gfqmdc",
-   "instagram": "https://www.instagram.com/gfqmdc",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10527,7 +10278,6 @@
    "id": "O-132",
    "name": "DMV Queer Dance",
    "link": "https://www.instagram.com/dmv_queer_dance/",
-   "instagram": "https://www.instagram.com/dmv_queer_dance/",
    "kind": "Art participatory",
    "vetted": "Yes",
    "check_day": "",
@@ -10537,7 +10287,6 @@
    "id": "O-133",
    "name": "Backbone Comedy",
    "link": "https://www.instagram.com/backbonecomedydc/",
-   "instagram": "https://www.instagram.com/backbonecomedydc/",
    "kind": "Art view/shop",
    "vetted": "Yes",
    "check_day": "",
@@ -10547,7 +10296,6 @@
    "id": "O-134",
    "name": "Booty Rex",
    "link": "https://www.instagram.com/bootyrexparty/",
-   "instagram": "https://www.instagram.com/bootyrexparty/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",
@@ -10557,7 +10305,6 @@
    "id": "O-135",
    "name": "Sophie Parties",
    "link": "https://www.instagram.com/sophieparties/",
-   "instagram": "https://www.instagram.com/sophieparties/",
    "kind": "Party",
    "vetted": "Yes",
    "check_day": "",

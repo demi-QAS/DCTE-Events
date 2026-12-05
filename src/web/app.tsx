@@ -6,6 +6,9 @@ import { events } from './events.js';
 import { places } from './places.js';
 import { sharing } from './sharing.js';
 import { roundup } from './roundup.js';
+import { sources } from './sources.js';
+import { home } from './home.js';
+import { simple } from './simple.js';
 
 export const app = new Hono();
 
@@ -33,11 +36,14 @@ app.get('/static/*', (c) => {
 app.get('/healthz', (c) => c.text('ok'));
 app.get('/robots.txt', (c) => c.text('User-agent: *\nDisallow: /\n'));
 
+app.route('/', home);
 app.route('/', account);
 app.route('/', events);
 app.route('/', places);
 app.route('/', sharing);
 app.route('/', roundup);
+app.route('/', sources);
+app.route('/', simple);
 
 app.notFound((c) => c.text('Not found', 404));
 app.onError((err, c) => {

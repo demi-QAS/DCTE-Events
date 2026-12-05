@@ -154,3 +154,62 @@ test('sign-in: admin password, member link + phone, CSRF, admin-only pages', asy
   assert.equal((await app.request('/team', { headers: { cookie: mc } })).status, 403);
   assert.equal((await app.request('/events')).status, 302);
 });
+
+// ---------- Dec 5 additions ----------
+import { applyPatches } from '../src/cli/patches.js';
+import { formatAddress, lookup } from '../src/domain/geocode.js';
+import { mkdtempSync, writeFileSync as wf } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join as pjoin } from 'node:path';
+
+test('one-time patch: merges duplicates, keeps wording, fills blanks only, runs once', async () => {
+  await db.run("INSERT INTO venues (id, name) VALUES ('showtime', 'Showtime'), ('showtime-lounge', 'Showtime Lounge'), ('route-x', 'A to B')");
+  await db.run("UPDATE venues SET address = 'Already typed' WHERE id = 'trade'");
+  const e1 = await createRecord('events', { title: 'Dyke Night', date: '2026-12-16', venue_id: 'showtime' }, 'system');
+  const e2 = await createRecord('events', { title: 'March', date: '2026-12-17', venue_id: 'route-x' }, 'system');
+  const dir = mkdtempSync(pjoin(tmpdir(), 'patch-'));
+  wf(pjoin(dir, 'p.json'), JSON.stringify({ name: 'test-patch', merge: [{ from: 'showtime', into: 'showtime-lounge', keep_text: '' }], to_text: [{ id: 'route-x', text: 'A to B' }],
+    fill: [{ id: 'showtime-lounge', field: 'website', value: 'https://example.org' }, { id: 'trade', field: 'address', value: 'Overwrite attempt' }] }));
+  assert.deepEqual(await applyPatches(dir), ['test-patch']);
+  const ev1 = await db.get<any>('SELECT venue_id, location_text FROM events WHERE id = ?', e1);
+  const ev2 = await db.get<any>('SELECT venue_id, location_text FROM events WHERE id = ?', e2);
+  assert.equal(ev1.venue_id, 'showtime-lounge');
+  assert.deepEqual([ev2.venue_id, ev2.location_text], ['', 'A to B']);
+  assert.equal((await db.get<any>("SELECT address FROM venues WHERE id = 'trade'")).address, 'Already typed');
+  assert.equal((await db.get<any>("SELECT website FROM venues WHERE id = 'showtime-lounge'")).website, 'https://example.org');
+  assert.equal(await db.get("SELECT 1 FROM venues WHERE id = 'showtime'"), undefined);
+  assert.deepEqual(await applyPatches(dir), []);
+});
+
+test('address lookup: DC first, formatted plainly, nothing saved', async () => {
+  assert.equal(formatAddress({ house_number: '901', road: 'G Street Northwest', city: 'Washington', state: 'District of Columbia', postcode: '20001' }, 'x'), '901 G Street Northwest, Washington, DC 20001');
+  const seen: string[] = [];
+  const fake = (async (url: string, init: any) => {
+    seen.push(url);
+    assert.match(init.headers['User-Agent'], /DCTransGuide/);
+    const body = url.includes('bounded=1') ? [] : [{ lat: '38.89', lon: '-77.02', display_name: 'MLK Library, DC', address: { road: 'G St NW', city: 'Washington', state: 'District of Columbia' } }];
+    return new Response(JSON.stringify(body), { status: 200 });
+  }) as unknown as typeof fetch;
+  const r = await lookup('MLK Library', fake);
+  assert.equal(seen.length, 2);
+  assert.equal(r[0].address, 'G St NW, Washington, DC');
+});
+
+test('sources checklist, duplicate guard, public pages, simple tables', async () => {
+  const login = await app.request('/login', { method: 'POST', body: new URLSearchParams({ email: 'admin@example.test', password: 'a-long-test-password' }) });
+  const cookie = login.headers.get('set-cookie')!.split(';')[0];
+  const page = await (await app.request('/events', { headers: { cookie } })).text();
+  const csrf = page.match(/name="csrf" content="([^"]+)"/)![1];
+  await db.run("INSERT INTO organizers (id, name, link) VALUES ('O-001', 'As You Are', 'https://example.org')");
+  const body = JSON.stringify({ week: '2026-12-10', on: true });
+  const r = await app.request('/api/sources/O-001/check', { method: 'POST', headers: { cookie, 'x-csrf-token': csrf, 'content-type': 'application/json', 'content-length': String(body.length) }, body });
+  assert.equal((await r.json()).done, 1);
+  assert.match(await (await app.request('/sources?week=2026-12-10', { headers: { cookie } })).text(), /1 of 1 checked/);
+  // Same title, same date → asks first.
+  await createRecord('events', { title: 'Trans Night', date: '2026-12-15' }, 'system');
+  const form = new URLSearchParams({ _csrf: csrf, title: 'TRANS NIGHT', date: '2026-12-15', _quick: '1' });
+  const dup = await app.request('/events/new', { method: 'POST', headers: { cookie, 'content-type': 'application/x-www-form-urlencoded', 'content-length': String(form.toString().length) }, body: form.toString() });
+  assert.match(await dup.text(), /looks like a duplicate/);
+  for (const path of ['/', '/?lang=es', '/help']) assert.equal((await app.request(path)).status, 200);
+  for (const path of ['/simple/events', '/simple/recurring', '/simple/venues', '/sources']) assert.equal((await app.request(path, { headers: { cookie } })).status, 200);
+});

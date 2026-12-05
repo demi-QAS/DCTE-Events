@@ -53,7 +53,6 @@ const cols = (t: Table) => ['id', ...Object.keys(TABLES[t].fields)];
 
 // ---------- pages ----------
 
-events.get('/', (c) => c.redirect('/events'));
 
 events.get('/events', any, async (c) => {
   const venues = await listRecords<Venue>('venues');
@@ -63,6 +62,7 @@ events.get('/events', any, async (c) => {
         <h1>Events</h1>
         <div class="row">
           <a class="btn plum" href="/events/new">+ Add an event</a>
+          <a class="btn ghost" href="/events/new?quick=1">Quick add</a>
           <a class="btn ghost" href="/roundup">Build this week's roundup</a>
         </div>
       </div>
@@ -89,11 +89,12 @@ events.get('/events', any, async (c) => {
           <button class="btn small ghost" id="dlcsv">Download CSV (what's shown)</button>
           <a class="btn small ghost" href="/export/events.csv">Download all events (workbook columns)</a>
           <span class="muted">Click a cell to edit it. Changes save on their own.</span>
+          <a class="simplelink" href="/simple/events">Using a keyboard or screen reader? Open the simple table</a>
         </div>
         <div id="table"></div>
       </section>
       <section data-panel="calendar" class="box" hidden>
-        <p class="muted">Solid: one-off events. Striped: recurring. Plum outline: posted. Click one to open it.</p>
+        <p class="muted">Solid: one-off events. Striped: recurring. Plum outline: posted. Click an event to open it, or an empty spot on a day to add one there.</p>
         <div id="calendar"></div>
       </section>
       <dialog id="sharedlg" class="dlg">
@@ -114,7 +115,7 @@ events.get('/events', any, async (c) => {
   );
 });
 
-async function formPage(c: Context, table: 'events' | 'recurring', row: Record<string, any>, mode: 'new' | 'edit', error?: string) {
+async function formPage(c: Context, table: 'events' | 'recurring', row: Record<string, any>, mode: 'new' | 'edit', error?: string, extra: { quick?: boolean; dup?: { id: string; title: string } } = {}) {
   const venues = await listRecords<Venue>('venues');
   const isRec = table === 'recurring';
   const id = row.id as string | undefined;
@@ -128,8 +129,9 @@ async function formPage(c: Context, table: 'events' | 'recurring', row: Record<s
           {mode === 'edit' && c.get('user').kind === 'admin' && <form method="post" action={`/${table}/${id}/delete`}><input type="hidden" name="_csrf" value={c.get('csrf')} /><button class="btn small danger" data-confirm="Delete this for good? (Setting Status to Skipped keeps the record.)">Delete</button></form>}
         </div>
       </div>
-      {mode === 'new' && <div class="topbar tide-top"><div class="row"><button class="iconbtn" id="back" hidden aria-label="Back">←</button><span class="kicker" id="kicker"></span></div><div class="tidebar" role="progressbar" aria-valuemin={0} aria-valuemax={100}><div id="tidebar"></div></div></div>}
-      <EventForm row={row} venues={venues} csrf={c.get('csrf')} action={mode === 'new' ? `/${table}/new` : `/${table}/${id}`} mode={mode} error={error} recurring={isRec} />
+      {mode === 'new' && !extra.quick && <div class="topbar tide-top"><div class="row"><button class="iconbtn" id="back" hidden aria-label="Back">←</button><span class="kicker" id="kicker"></span></div><div class="tidebar" role="progressbar" aria-label="How far through the form" aria-valuemin={0} aria-valuemax={100}><div id="tidebar"></div></div></div>}
+      {mode === 'new' && <p class="row small">{extra.quick ? <a href={`/${table}/new${row.date ? `?date=${row.date}` : ''}`}>Walk me through it instead</a> : <a href={`/${table}/new?quick=1${row.date ? `&date=${row.date}` : ''}`}>Quick add: everything on one page</a>}</p>}
+      <EventForm row={row} venues={venues} csrf={c.get('csrf')} action={mode === 'new' ? `/${table}/new` : `/${table}/${id}`} mode={mode} error={error} recurring={isRec} quick={extra.quick} dup={extra.dup} />
       {hist.length > 0 && <details class="wave"><summary><span>History</span><span class="muted">{hist.length} changes</span></summary><div class="log">{hist.map((h) => <div><b>{h.name ?? h.actor}</b> · {h.at} · {h.action.split('.').pop()}{h.detail && h.action.endsWith('update') ? `: ${Object.keys(JSON.parse(h.detail)).join(', ')}` : ''}</div>)}</div></details>}
     </AppPage>,
   );
@@ -139,15 +141,22 @@ for (const table of ['events', 'recurring'] as const) {
   events.get(`/${table}/new`, any, async (c) => {
     const copy = c.req.query('from') ? await getRecord(table, c.req.query('from')!) : null;
     const row: Record<string, any> = copy ? { ...copy, id: undefined, status: 'Found', verified: 0 } : { status: 'Found', repeats: 'Weekly', weeks: 'Every', active: 'Active', date: c.req.query('date') ?? '' };
-    return formPage(c, table, row, 'new');
+    return formPage(c, table, row, 'new', undefined, { quick: !!c.req.query('quick') });
   });
   events.post(`/${table}/new`, any, async (c) => {
     const data = await fromForm(c, table);
+    const body = await c.req.parseBody();
+    const quick = !!body._quick;
+    if (table === 'events' && body._dup !== 'ok' && data.date && data.title) {
+      const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+      const same = (await (await getDb()).all<{ id: string; title: string }>('SELECT id, title FROM events WHERE date = ?', String(data.date))).find((e) => norm(e.title) === norm(String(data.title)));
+      if (same) return formPage(c, table, data, 'new', undefined, { quick: true, dup: same });
+    }
     try {
       const id = await createRecord(table, { ...data, ...(table === 'events' ? { source: `Added by ${c.get('user').name}` } : {}) }, actorOf(c));
       return c.redirect(`/${table}/${id}?ok=${encodeURIComponent('Added.')}`);
     } catch (e) {
-      if (e instanceof RecordError) return formPage(c, table, data, 'new', e.message);
+      if (e instanceof RecordError) return formPage(c, table, data, 'new', e.message, { quick });
       throw e;
     }
   });
@@ -178,6 +187,7 @@ for (const table of ['events', 'recurring'] as const) {
 events.get('/recurring', any, async (c) => c.html(
   <AppPage title="Recurring events" user={c.get('user')} csrf={c.get('csrf')} active="/recurring" flash={flashOf(c)} wide scripts={['vendor/tabulator.min.js', 'recurring.js']} styles={['vendor/tabulator.min.css']} reviewCount={await reviewCount()}>
     <div class="pagehead"><h1>Recurring events</h1><div class="row"><a class="btn plum" href="/recurring/new">+ Add a recurring event</a><a class="btn ghost" href="/export/recurring.csv">Download CSV</a></div></div>
+    <p><a class="simplelink" href="/simple/recurring">Using a keyboard or screen reader? Open the simple table</a></p>
     <p class="muted">These fill themselves into the calendar and the roundup list each week. "Always include" ones come pre-ticked in spirit: they show as recommended. Varies and Hiatus ones never place themselves.</p>
     <section class="box"><div id="table"></div></section>
   </AppPage>,

@@ -35,11 +35,11 @@ export const TABLES = {
   },
   venues: {
     prefix: '', pad: 0,
-    fields: { name: 'title', address: 'text', lat: 'num', lng: 'num', wheelchair: { enum: WHEEL_VENUE }, never_accessible: 'bool', asl: 'bool', access_notes: 'long', access_source: 'text', access_checked: 'date', metro: 'text', instagram: 'url', notes: 'long', source: 'text' } as Record<string, Kind>,
+    fields: { name: 'title', address: 'text', lat: 'num', lng: 'num', wheelchair: { enum: WHEEL_VENUE }, never_accessible: 'bool', asl: 'bool', access_notes: 'long', access_source: 'text', access_checked: 'date', metro: 'text', website: 'url', instagram: 'url', notes: 'long', source: 'text' } as Record<string, Kind>,
   },
   organizers: {
     prefix: 'O-', pad: 3,
-    fields: { name: 'title', link: 'url', instagram: 'url', kind: 'text', vetted: 'bool', check_day: 'text', notes: 'long' } as Record<string, Kind>,
+    fields: { name: 'title', link: 'url', kind: 'text', vetted: 'bool', check_day: 'text', notes: 'long' } as Record<string, Kind>,
   },
 } as const;
 export type Table = keyof typeof TABLES;

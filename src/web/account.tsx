@@ -23,7 +23,7 @@ const safeNext = (n: string | undefined) => (n && /^\/[a-z0-9/_-]*$/i.test(n) &&
 
 const Login = (p: { error?: string; next?: string }) => (
   <ShorePage title="Sign in">
-    <main class="gate rise">
+    <main class="gate rise" id="main">
       <div class="kicker">DC TRANS EXPANSIVE · DC TRANS GUIDE</div>
       <h1>Welcome back.</h1>
       {p.error && <div class="alert" role="alert">{p.error}</div>}
@@ -71,7 +71,7 @@ const WHY: Record<string, string> = {
 
 const Gate = (p: { token: string; name: string; error?: string }) => (
   <ShorePage title="Welcome">
-    <main class="gate rise">
+    <main class="gate rise" id="main">
       <div class="kicker">DC TRANS EXPANSIVE · DC TRANS GUIDE</div>
       <h1>Hi {p.name.split(' ')[0]}. Come on in.</h1>
       <p style="font-size:18px">Enter the phone number Demi has on file for you. That's your key: no password to remember.</p>
@@ -88,7 +88,7 @@ const Gate = (p: { token: string; name: string; error?: string }) => (
 
 const Closed = (p: { why: string }) => (
   <ShorePage title="Link problem">
-    <main class="gate rise"><div class="kicker">DC TRANS GUIDE</div><h1>That link didn't work</h1><p style="font-size:18px">{WHY[p.why] ?? WHY.unknown}</p></main>
+    <main class="gate rise" id="main"><div class="kicker">DC TRANS GUIDE</div><h1>That link didn't work</h1><p style="font-size:18px">{WHY[p.why] ?? WHY.unknown}</p></main>
   </ShorePage>
 );
 
@@ -132,7 +132,7 @@ account.get('/team', admin, async (c) => {
           <h2>People</h2>
           {members.length ? (
             <div class="tablewrap"><table class="list">
-              <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Last seen</th><th></th></tr></thead>
+              <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Last seen</th><th><span class="sr">Actions</span></th></tr></thead>
               <tbody>{members.map((m) => (
                 <tr>
                   <td>{m.name}{!m.active && <span class="status archived"> off</span>}</td><td>{m.email ?? '—'}</td><td class="mono">•••• {m.phone_last4}</td><td>{m.last_seen_at?.slice(0, 10) ?? 'never'}</td>
@@ -187,6 +187,28 @@ account.post('/team/:id/on', admin, async (c) => { await setMemberActive(Number(
 
 // ---------- settings (admin) ----------
 
+/** Everything needed to get Gmail working, with the exact values the app expects. */
+function GmailBox({ c, me }: { c: Context; me: { email: string; gmail_address: string | null } }) {
+  const base = publicUrl(new URL(c.req.url).origin);
+  const want = `${base}/settings/google/callback`;
+  const have = process.env.GOOGLE_REDIRECT_URI ?? '';
+  const missing = ['GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'GOOGLE_REDIRECT_URI'].filter((k) => !process.env[k]);
+  const onOtherHost = new URL(c.req.url).host !== new URL(base).host;
+  return (
+    <div class="stack">
+      <p>Optional. Without it, the Team page gives you each invite link to send yourself.</p>
+      {missing.length > 0 && <p class="notice">Not set up: Railway is missing {missing.join(', ')}.</p>}
+      {have && have !== want && <p class="alert">GOOGLE_REDIRECT_URI is <code>{have}</code> but should be <code>{want}</code>. Fix it in Railway and in Google Cloud (Credentials → your OAuth client → Authorized redirect URIs). They must match exactly.</p>}
+      {onOtherHost && <p class="alert">You're on {new URL(c.req.url).host}, but GUIDE_PUBLIC_URL says {new URL(base).host}. Open Settings at {base} before connecting, or the sign-in can't finish.</p>}
+      <div class="linkbox"><b>Redirect URI to paste into Google Cloud:</b><input readonly value={want} aria-label="Redirect URI" /><button class="btn small" type="button" data-copy={want}>Copy</button></div>
+      {missing.length === 0 && (me.gmail_address
+        ? <><p>Invites go out from <b>{me.gmail_address}</b>.</p><form method="post" action="/settings/gmail/disconnect"><Csrf v={c.get('csrf')} /><button class="btn small ghost">Disconnect Gmail</button></form></>
+        : <form method="post" action="/settings/gmail/connect"><Csrf v={c.get('csrf')} /><p>Google will ask you to sign in. Use <b>{me.email}</b>: the app only accepts the Gmail that matches your admin email.</p><button class="btn small">Connect Gmail</button></form>)}
+      <p class="muted">Personal @gmail.com accounts: Google keeps unreviewed apps in "testing", and those connections expire after about a week. A Google Workspace address set to "Internal" doesn't expire. When DCTE's own email is ready, change your admin email to it, then reconnect.</p>
+    </div>
+  );
+}
+
 account.get('/settings', admin, async (c) => {
   const db = await getDb();
   const me = (await db.get<{ email: string; gmail_address: string | null }>('SELECT email, gmail_address FROM users WHERE id = ?', c.get('user').id))!;
@@ -199,10 +221,7 @@ account.get('/settings', admin, async (c) => {
         <div class="stack">
           <section class="box">
             <h2>Email</h2>
-            {!googleConfigured() ? <p>Gmail sending isn't set up on the server (see DEPLOY.md, step 6). Invites show a link for you to send yourself until then.</p>
-              : me.gmail_address ? <><p>Invites go out from <b>{me.gmail_address}</b>.</p><form method="post" action="/settings/gmail/disconnect"><Csrf v={c.get('csrf')} /><button class="btn small ghost">Disconnect Gmail</button></form></>
-              : <form method="post" action="/settings/gmail/connect"><Csrf v={c.get('csrf')} /><p>Connect the Gmail for {me.email} so invites send from your address.</p><button class="btn small">Connect Gmail</button></form>}
-            <p class="muted">When DCTE's own email is ready: change your admin email to it, then reconnect Gmail. Invites will come from DCTE.</p>
+            <GmailBox c={c} me={me} />
           </section>
           <section class="box">
             <h2>Change password or email</h2>
@@ -258,13 +277,17 @@ account.post('/settings/gmail/connect', admin, async (c) => {
   setCookie(c, 'guide_oauth', state, { httpOnly: true, sameSite: 'Lax', path: '/', maxAge: 600, secure: new URL(c.req.url).protocol === 'https:' });
   return c.redirect(googleAuthorizeUrl(state, c.get('user').email ?? ''));
 });
-account.get('/settings/google/callback', admin, async (c) => {
+async function googleCallback(c: Context) {
   const state = getCookie(c, 'guide_oauth');
   deleteCookie(c, 'guide_oauth', { path: '/' });
-  if (!state || state !== c.req.query('state')) return c.redirect('/settings?err=That%20Google%20sign-in%20expired.%20Try%20again.');
+  if (c.req.query('error')) return c.redirect(`/settings?err=${encodeURIComponent(`Google said: ${c.req.query('error')}. Nothing was connected.`)}`);
+  if (!state || state !== c.req.query('state')) return c.redirect('/settings?err=That%20Google%20sign-in%20didn%27t%20come%20back%20to%20the%20same%20address%20it%20started%20from.%20Open%20Settings%20at%20your%20GUIDE_PUBLIC_URL%20and%20try%20again.');
   try {
     const email = await connectGmail(c.get('user').id, c.get('user').email ?? '', c.req.query('code') ?? '');
     return c.redirect(`/settings?ok=${encodeURIComponent(`Connected ${email}.`)}`);
   } catch (e) { return c.redirect(`/settings?err=${encodeURIComponent((e as Error).message)}`); }
-});
+}
+// Both paths work: the second is the one older Community Reports setups used.
+account.get('/settings/google/callback', admin, googleCallback);
+account.get('/admin/google/callback', admin, googleCallback);
 account.post('/settings/gmail/disconnect', admin, async (c) => { await disconnectGmail(c.get('user').id); return c.redirect('/settings?ok=Gmail%20disconnected.'); });

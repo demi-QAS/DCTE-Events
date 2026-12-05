@@ -102,6 +102,14 @@
     if (b) { e.preventDefault(); G.api('/api/events/' + b.getAttribute('data-check'), { check_org: 1 }).then(function (r) { if (r.ok) { b.closest('.access-q').innerHTML = '🧡 Check with organizers added'; refresh(); } else G.toast(r.error, true); }); }
   });
 
+  var stars = document.getElementById('tickstars');
+  if (stars) stars.addEventListener('click', function () {
+    var boxes = Array.prototype.filter.call(document.querySelectorAll('li.pick:not(.meh) [data-pick]'), function (b) { return !b.checked && b.closest('li').querySelector('b').textContent.indexOf('★') === 0; });
+    if (!boxes.length) { G.toast('Every ★ is already ticked.'); return; }
+    boxes.forEach(function (b) { b.checked = true; b.dispatchEvent(new Event('change', { bubbles: true })); });
+    G.toast(boxes.length + ' ★ events ticked.');
+  });
+
   function filterList() {
     var only = document.getElementById('onlypicked').checked, hide = document.getElementById('hidefound').checked;
     document.querySelectorAll('li.pick').forEach(function (li) {

@@ -14,7 +14,7 @@ const JS = 'text/javascript; charset=utf-8', CSS = 'text/css; charset=utf-8';
 
 export const STATIC: Record<string, { body: Buffer; type: string }> = {
   'guide.css': { body: read('guide.css'), type: CSS },
-  ...Object.fromEntries(['common.js', 'tide.js', 'eventform.js', 'events.js', 'recurring.js', 'venues.js', 'review.js', 'roundup.js'].map((f) => [f, { body: read(f), type: JS }])),
+  ...Object.fromEntries(['common.js', 'tide.js', 'eventform.js', 'events.js', 'recurring.js', 'venues.js', 'review.js', 'roundup.js', 'venueform.js', 'sources.js'].map((f) => [f, { body: read(f), type: JS }])),
   'vendor/tabulator.min.js': { body: pkg('tabulator-tables', 'dist/js/tabulator.min.js'), type: JS },
   'vendor/tabulator.min.css': { body: pkg('tabulator-tables', 'dist/css/tabulator_simple.min.css'), type: CSS },
   'vendor/fullcalendar.min.js': { body: pkg('fullcalendar', 'index.global.min.js'), type: JS },

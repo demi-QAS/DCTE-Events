@@ -55,7 +55,7 @@ roundup.get('/roundup/:week', any, async (c) => {
         <section class="box" id="pick">
           <h2>1 · Pick events <span class="muted" data-pickcount>{chosen.length} picked</span></h2>
           <p class="muted">Everything on the calendar this week. Recurring events are marked ↻ and ones marked "Always include" have a ★. Nothing is ticked for you. <a href={`/events/new?date=${w}`}>Add an event</a> if something's missing.</p>
-          <div class="row filters"><label class="check slim"><input type="checkbox" id="onlypicked" /> <span>Only show picked</span></label><label class="check slim"><input type="checkbox" id="hidefound" /> <span>Hide skipped-looking (recurring, not ★)</span></label></div>
+          <div class="row filters"><button type="button" class="btn small" id="tickstars">Tick every ★</button><label class="check slim"><input type="checkbox" id="onlypicked" /> <span>Only show picked</span></label><label class="check slim"><input type="checkbox" id="hidefound" /> <span>Hide skipped-looking (recurring, not ★)</span></label></div>
           {days.map((d) => {
             const its = all.filter((i) => i.date === d);
             return (
@@ -168,7 +168,7 @@ roundup.get('/roundup/:week', any, async (c) => {
         </div>
         <p class="muted">The zip has every slide as a PNG for Instagram (1080 × 1350), Stories versions (1080 × 1920), a print-ready PDF, the caption and alt text for each slide.</p>
         <div class="cols">
-          <div><h3>Caption</h3><textarea class="captionbox" readonly id="caption">{caption(r, await slideSpecs(r))}</textarea><button class="btn small ghost" data-copy-from="caption">Copy caption</button></div>
+          <div><h3><label for="caption">Caption</label></h3><textarea class="captionbox" readonly id="caption">{caption(r, await slideSpecs(r))}</textarea><button class="btn small ghost" data-copy-from="caption">Copy caption</button></div>
           <div><h3>After you post</h3><p>Mark everything posted so it won't sneak into next week's roundup.</p>
             <form method="post" action={`/roundup/${w}/posted`}><Csrf v={c.get('csrf')} /><button class="btn" data-confirm="Mark every one-off event in this roundup as Posted?">Mark this roundup posted</button></form></div>
         </div>

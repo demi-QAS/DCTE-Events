@@ -29,10 +29,11 @@ export const Wash = () => (
 );
 
 /** Sign-in and public pages: pink sand, ocean at the bottom. */
-export const ShorePage = (p: { title: string; children: Child; waves?: boolean; scripts?: string[] }) => (
-  <html lang="en">
+export const ShorePage = (p: { title: string; children: Child; waves?: boolean; scripts?: string[]; lang?: string }) => (
+  <html lang={p.lang ?? 'en'}>
     <Head title={`${p.title} · DC Trans Guide`} />
     <body>
+      <a class="skip" href="#main">Skip to content</a>
       {p.children}
       {p.waves !== false && <Waves />}
       {(p.scripts ?? []).map((s) => <script src={`/static/${s}`} defer></script>)}
@@ -43,7 +44,7 @@ export const ShorePage = (p: { title: string; children: Child; waves?: boolean; 
 export type Flash = { text: string; err?: boolean } | null;
 
 const NAV = [
-  ['/events', 'Events'], ['/roundup', 'Roundup'], ['/recurring', 'Recurring'], ['/venues', 'Venues'], ['/review', 'Review'], ['/shares', 'Share & subscribe'],
+  ['/events', 'Events'], ['/sources', 'Sources'], ['/roundup', 'Roundup'], ['/recurring', 'Recurring'], ['/venues', 'Venues'], ['/review', 'Review'], ['/shares', 'Share & subscribe'], ['/help', 'Help'],
 ] as const;
 
 /** The workspace: everyone signed in sees the same tools; the admin also sees Team and Settings. */

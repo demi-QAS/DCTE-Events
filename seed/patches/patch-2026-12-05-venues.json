@@ -1,0 +1,420 @@
+{
+ "name": "2026-12-05-venues",
+ "merge": [
+  {
+   "from": "wilson-building",
+   "into": "john-a-wilson-building",
+   "keep_text": ""
+  },
+  {
+   "from": "annie-s-paramount",
+   "into": "annie-s-paramount-steakhouse",
+   "keep_text": ""
+  },
+  {
+   "from": "malcolm-x",
+   "into": "malcolm-x-park",
+   "keep_text": ""
+  },
+  {
+   "from": "meridian-hill-malcolm-x-park",
+   "into": "malcolm-x-park",
+   "keep_text": "Meridian Hill / Malcolm X Park"
+  },
+  {
+   "from": "showtime",
+   "into": "showtime-lounge",
+   "keep_text": ""
+  },
+  {
+   "from": "all-souls-church",
+   "into": "all-souls-church-unitarian",
+   "keep_text": ""
+  },
+  {
+   "from": "red-bear",
+   "into": "red-bear-brewing-co",
+   "keep_text": ""
+  },
+  {
+   "from": "jr-s-bar-and-grill",
+   "into": "jr-s-bar",
+   "keep_text": ""
+  },
+  {
+   "from": "dc-brau",
+   "into": "dc-brau-brewery",
+   "keep_text": ""
+  },
+  {
+   "from": "revolt-check-if-chanced",
+   "into": "revolt",
+   "keep_text": ""
+  },
+  {
+   "from": "618-0",
+   "into": "618-h-st-nw",
+   "keep_text": ""
+  },
+  {
+   "from": "doubles-patio",
+   "into": "doubles",
+   "keep_text": "Doubles Patio"
+  },
+  {
+   "from": "the-dc-lgbtq-community-center-and-reelab",
+   "into": "the-dc-lgbtq-community-center",
+   "keep_text": ""
+  }
+ ],
+ "to_text": [
+  {
+   "id": "fort-totten-metro-to-union-market",
+   "text": "Fort Totten Metro to Union Market"
+  },
+  {
+   "id": "aleitha-tanner-park-to-as-you-are",
+   "text": "Aleitha Tanner Park to As You Are"
+  },
+  {
+   "id": "mcpherson-square-to-hains-point",
+   "text": "McPherson Square to Hains Point"
+  },
+  {
+   "id": "smithsonian-metro-to-hains-point",
+   "text": "Smithsonian Metro to Hains Point"
+  },
+  {
+   "id": "black-cat-and-transmission",
+   "text": "Black Cat & Transmission"
+  },
+  {
+   "id": "sinners-and-saints-death-punch-mixxed",
+   "text": "Sinners & Saints / Death Punch / Mixxed"
+  },
+  {
+   "id": "arepa-zone-and-green-lantern",
+   "text": "Arepa Zone & Green Lantern"
+  },
+  {
+   "id": "us-capitol-and-washington-city-church-of",
+   "text": "US Capitol & Washington City Church of Brethren"
+  },
+  {
+   "id": "baltimore",
+   "text": "Baltimore"
+  }
+ ],
+ "fill": [
+  {
+   "id": "52-o-street-nw",
+   "field": "address",
+   "value": "52 O Street NW"
+  },
+  {
+   "id": "1800-perry-st-ne",
+   "field": "address",
+   "value": "1800 Perry St NE"
+  },
+  {
+   "id": "1300-i-st-nw",
+   "field": "address",
+   "value": "1300 I St NW"
+  },
+  {
+   "id": "899-north-capitol-st-ne",
+   "field": "address",
+   "value": "899 North Capitol St NE"
+  },
+  {
+   "id": "3763-83rd-st-1b-jackson-heights-ny-11372",
+   "field": "address",
+   "value": "3763 83rd St #1B, Jackson Heights, NY 11372"
+  },
+  {
+   "id": "618-h-st-nw",
+   "field": "address",
+   "value": "618 H St NW"
+  },
+  {
+   "id": "1624-u-st-nw",
+   "field": "address",
+   "value": "1624 U St NW"
+  },
+  {
+   "id": "1701-q-st-nw",
+   "field": "address",
+   "value": "1701 Q St NW"
+  },
+  {
+   "id": "black-cat",
+   "field": "website",
+   "value": "https://www.blackcatdc.com/schedule.html"
+  },
+  {
+   "id": "dc9",
+   "field": "website",
+   "value": "https://dc9.club/events/"
+  },
+  {
+   "id": "friends-of-dorothy-cafe",
+   "field": "instagram",
+   "value": "https://www.instagram.com/friendsofdorothycafe/"
+  },
+  {
+   "id": "songbyrd",
+   "field": "website",
+   "value": "https://songbyrddc.com/events/"
+  },
+  {
+   "id": "transmission",
+   "field": "website",
+   "value": "https://linktr.ee/transmissiondc"
+  },
+  {
+   "id": "femme-fatale-dc",
+   "field": "website",
+   "value": "https://www.femmefataledc.com/events"
+  },
+  {
+   "id": "moco-pride-center",
+   "field": "website",
+   "value": "https://www.mocopridefamily.org/events"
+  },
+  {
+   "id": "rhizome",
+   "field": "website",
+   "value": "https://www.rhizomedc.org/new-events"
+  },
+  {
+   "id": "the-dc-lgbtq-community-center",
+   "field": "website",
+   "value": "https://thedccenter.org/calendar/"
+  },
+  {
+   "id": "bol-co-op",
+   "field": "website",
+   "value": "https://withfriends.co/bol/events:category=all"
+  },
+  {
+   "id": "lux-dc",
+   "field": "instagram",
+   "value": "https://www.instagram.com/flux_dc/"
+  },
+  {
+   "id": "merry-pin",
+   "field": "website",
+   "value": "https://www.merrypindc.com/events"
+  },
+  {
+   "id": "little-district-books",
+   "field": "website",
+   "value": "https://littledistrictbooks.com/collections/events"
+  },
+  {
+   "id": "9-30-club",
+   "field": "instagram",
+   "value": "https://www.instagram.com/930club/"
+  },
+  {
+   "id": "annie-s-paramount-steakhouse",
+   "field": "instagram",
+   "value": "https://www.instagram.com/anniesparamount/"
+  },
+  {
+   "id": "as-you-are",
+   "field": "instagram",
+   "value": "https://www.instagram.com/asyouaredc/"
+  },
+  {
+   "id": "black-cat",
+   "field": "instagram",
+   "value": "https://www.instagram.com/blackcatdc/"
+  },
+  {
+   "id": "crooked-run-fermentation",
+   "field": "instagram",
+   "value": "https://www.instagram.com/crookedrunfermentation/"
+  },
+  {
+   "id": "crush-dance-bar",
+   "field": "instagram",
+   "value": "https://www.instagram.com/crush.dc/"
+  },
+  {
+   "id": "dandelion-collective",
+   "field": "instagram",
+   "value": "https://www.instagram.com/dandelioncollectivedc/"
+  },
+  {
+   "id": "dew-drop-inn",
+   "field": "instagram",
+   "value": "https://www.instagram.com/dewdropinndc/"
+  },
+  {
+   "id": "femme-fatale-dc",
+   "field": "instagram",
+   "value": "https://www.instagram.com/femmefataledc/"
+  },
+  {
+   "id": "her-diner",
+   "field": "instagram",
+   "value": "https://www.instagram.com/herdinerdc/"
+  },
+  {
+   "id": "jr-s-bar",
+   "field": "instagram",
+   "value": "https://www.instagram.com/jrsbardc/"
+  },
+  {
+   "id": "little-district-books",
+   "field": "instagram",
+   "value": "https://www.instagram.com/littledistrictbooks/"
+  },
+  {
+   "id": "mixxed-bar",
+   "field": "instagram",
+   "value": "https://www.instagram.com/mixxeddc/"
+  },
+  {
+   "id": "moco-pride-center",
+   "field": "instagram",
+   "value": "https://www.instagram.com/mocopridecenter/"
+  },
+  {
+   "id": "politics-and-prose-connecticut-ave",
+   "field": "instagram",
+   "value": "https://www.instagram.com/politicsprose/"
+  },
+  {
+   "id": "rhizome",
+   "field": "instagram",
+   "value": "https://www.instagram.com/rhizomedc/"
+  },
+  {
+   "id": "sinners-and-saints",
+   "field": "instagram",
+   "value": "https://www.instagram.com/sinnersandsaintsdc/"
+  },
+  {
+   "id": "spark-social-house",
+   "field": "instagram",
+   "value": "https://www.instagram.com/sparksocialdc/"
+  },
+  {
+   "id": "the-dc-lgbtq-community-center",
+   "field": "instagram",
+   "value": "https://www.instagram.com/thedccenter/"
+  },
+  {
+   "id": "thurst-lounge",
+   "field": "instagram",
+   "value": "https://www.instagram.com/thurstlounge/"
+  },
+  {
+   "id": "trade",
+   "field": "instagram",
+   "value": "https://www.instagram.com/tradedc/"
+  },
+  {
+   "id": "transmission",
+   "field": "instagram",
+   "value": "https://www.instagram.com/transmissiondc/"
+  },
+  {
+   "id": "uproar",
+   "field": "instagram",
+   "value": "https://www.instagram.com/uproardc/"
+  },
+  {
+   "id": "red-derby",
+   "field": "instagram",
+   "value": "https://www.instagram.com/thereddc/"
+  },
+  {
+   "id": "atlas-brew-works-bridge-district",
+   "field": "instagram",
+   "value": "https://www.instagram.com/atlasbrewworks/"
+  },
+  {
+   "id": "emissary-coffee",
+   "field": "instagram",
+   "value": "https://www.instagram.com/emissarydc/"
+  },
+  {
+   "id": "lost-city-books",
+   "field": "instagram",
+   "value": "https://www.instagram.com/lostcitybookstore/"
+  },
+  {
+   "id": "comet-ping-pong",
+   "field": "instagram",
+   "value": "https://www.instagram.com/cometpingpong/"
+  },
+  {
+   "id": "revolt",
+   "field": "instagram",
+   "value": "https://www.instagram.com/revoltdc/"
+  },
+  {
+   "id": "dc-bouldering-project",
+   "field": "instagram",
+   "value": "https://www.instagram.com/dcbp/"
+  },
+  {
+   "id": "mola-dc",
+   "field": "instagram",
+   "value": "https://www.instagram.com/mola_dc/"
+  },
+  {
+   "id": "sankofa-video-books-and-caf",
+   "field": "instagram",
+   "value": "https://www.instagram.com/sankofadc/"
+  },
+  {
+   "id": "caf-u",
+   "field": "instagram",
+   "value": "https://www.instagram.com/cafeudc/"
+  },
+  {
+   "id": "solly-s-u-street-tavern",
+   "field": "instagram",
+   "value": "https://www.instagram.com/sollyspub/"
+  },
+  {
+   "id": "the-little-gay-pub",
+   "field": "instagram",
+   "value": "https://www.instagram.com/littlegaypub/"
+  },
+  {
+   "id": "fantom-comics",
+   "field": "instagram",
+   "value": "https://www.instagram.com/fantomcomics/"
+  },
+  {
+   "id": "raven-s-coven",
+   "field": "instagram",
+   "value": "https://www.instagram.com/ravenscovenmd/"
+  },
+  {
+   "id": "the-ottobar-baltimore",
+   "field": "instagram",
+   "value": "https://www.instagram.com/theottobar/"
+  },
+  {
+   "id": "petworth-flea",
+   "field": "instagram",
+   "value": "https://www.instagram.com/petworthflea/"
+  },
+  {
+   "id": "herring-run-park-baltimore",
+   "field": "instagram",
+   "value": "https://www.instagram.com/bmorezinefest/"
+  },
+  {
+   "id": "showtime-lounge",
+   "field": "instagram",
+   "value": "https://www.instagram.com/showtimedc/"
+  }
+ ]
+}
